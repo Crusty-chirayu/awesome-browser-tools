@@ -77,3 +77,83 @@ Right-click any text to instantly reveal font family, size, and weight.
 ### [Window Resizer Alt: Responsive Viewer](https://responsiveviewer.org/)
 **Category:** Developer Tools · **Platforms:** Chrome  
 Shows a page across multiple device viewports side-by-side simultaneously.
+
+### [Angular DevTools](https://angular.dev/tools/devtools)
+**Category:** Developer Tools · **Platforms:** Chrome, Firefox  
+Inspects Angular component trees, dependency injection, and change detection performance.
+
+### [Apollo Client Devtools](https://www.apollographql.com/docs/react/development-testing/developer-tooling/)
+**Category:** Developer Tools · **Platforms:** Chrome, Firefox  
+Debugs GraphQL queries, mutations, and normalized Apollo cache state in DevTools.
+
+### [BuiltWith Technology Profiler](https://builtwith.com/)
+**Category:** Developer Tools · **Platforms:** Chrome, Firefox, Edge  
+Reveals the frameworks, analytics, hosting, and libraries powering any website.
+
+### [Cookie-Editor](https://cookie-editor.com/)
+**Category:** Developer Tools · **Platforms:** Chrome, Firefox, Edge, Safari  
+Simple, privacy-friendly cookie manager to create, edit, delete, and export cookies per tab.
+
+### [Daily.dev](https://daily.dev/)
+**Category:** Developer Tools · **Platforms:** Chrome, Firefox, Edge, Brave  
+Turns your new tab into a curated developer news feed aggregated from top engineering blogs.
+
+### [Fake Filler](https://fakefiller.com/)
+**Category:** Developer Tools · **Platforms:** Chrome, Firefox, Edge  
+Fills all inputs on a form with dummy data in one click for rapid QA testing.
+
+### [GitZip for GitHub](https://kinolien.github.io/gitzip/)
+**Category:** Developer Tools · **Platforms:** Chrome, Firefox, Edge  
+Download any sub-directory or specific files from a GitHub repository as a ZIP without cloning.
+
+### [Hoppscotch Browser Extension](https://hoppscotch.io/)
+**Category:** Developer Tools · **Platforms:** Chrome, Firefox  
+Enables CORS-free local and private API testing directly from the Hoppscotch web client.
+
+### [JSON Formatter](https://github.com/callumlocke/json-formatter)
+**Category:** Developer Tools · **Platforms:** Chrome, Edge  
+Open-source JSON formatter with syntax highlighting, collapsible trees, and raw/parsed toggles.
+
+### [OctoLinker](https://github.com/OctoLinker/OctoLinker)
+**Category:** Developer Tools · **Platforms:** Chrome, Firefox, Edge  
+Turns import statements and dependency manifests on GitHub into clickable navigation links.
+
+### [Pesticide](https://pesticide.io/)
+**Category:** Developer Tools · **Platforms:** Chrome  
+Outlines every DOM element on a page to make CSS layout and box-model debugging effortless.
+
+### [Redux DevTools](https://github.com/reduxjs/redux-devtools)
+**Category:** Developer Tools · **Platforms:** Chrome, Firefox, Edge  
+Time-travel debugging, action inspection, and state diffing for Redux and Zustand stores.
+
+### [Sourcegraph](https://sourcegraph.com/)
+**Category:** Developer Tools · **Platforms:** Chrome, Firefox  
+Adds IDE-style go-to-definition, find-references, and code intelligence directly on GitHub.
+
+### [Svelte DevTools](https://github.com/sveltejs/svelte-devtools)
+**Category:** Developer Tools · **Platforms:** Chrome, Firefox  
+Inspects Svelte component trees, state, and props inside browser DevTools.
+
+### [Tampermonkey](https://www.tampermonkey.net/)
+**Category:** Developer Tools · **Platforms:** Chrome, Firefox, Edge, Safari  
+Popular userscript manager for running custom JavaScript automations on any website.
+
+### [User-Agent Switcher and Manager](https://add0n.com/useragent-switcher.html)
+**Category:** Developer Tools · **Platforms:** Chrome, Firefox, Edge  
+Spoofs browser User-Agent strings to test mobile, bot, and cross-browser rendering.
+
+### [Violentmonkey](https://violentmonkey.github.io/)
+**Category:** Developer Tools · **Platforms:** Chrome, Firefox, Edge  
+Open-source userscript manager supporting GreasyFork and custom automation scripts.
+
+### [Vue.js devtools](https://devtools.vuejs.org/)
+**Category:** Developer Tools · **Platforms:** Chrome, Firefox, Edge  
+Official DevTools extension for inspecting Vue components, Pinia/Vuex stores, and routing.
+
+### [Web Vitals](https://github.com/GoogleChrome/web-vitals-extension)
+**Category:** Developer Tools · **Platforms:** Chrome  
+Measures Core Web Vitals (LCP, INP, CLS) in real time as you browse any page.
+
+### [WhatRuns](https://www.whatruns.com/)
+**Category:** Developer Tools · **Platforms:** Chrome, Firefox  
+One-click detection of frameworks, WordPress plugins, fonts, and developer tools used on a site.

@@ -37,3 +37,23 @@ Snap receipts for points redeemable for gift cards; browser companion for deal a
 ### [Slickdeals](https://slickdeals.net/)
 **Category:** Shopping & Deals · **Platforms:** Chrome, Firefox  
 Community-curated deals and price-drop alerts pulled from thousands of retailers.
+
+### [AliRadar](https://aliradar.com/)
+**Category:** Shopping & Deals · **Platforms:** Chrome, Firefox, Edge  
+Tracks seller ratings and historical prices on AliExpress to help spot fake discounts.
+
+### [Coupert](https://www.coupert.com/)
+**Category:** Shopping & Deals · **Platforms:** Chrome, Firefox, Edge, Safari  
+Automatically tests coupon codes at checkout and compares prices across online stores.
+
+### [Cultivate](https://www.wecultivate.us/)
+**Category:** Shopping & Deals · **Platforms:** Chrome  
+Highlights ethical, sustainable, and local alternatives while you browse Amazon.
+
+### [InvisibleHand](https://www.getinvisiblehand.com/)
+**Category:** Shopping & Deals · **Platforms:** Chrome, Firefox, Safari  
+Quietly notifies you when a product or flight you're viewing is cheaper on another verified site.
+
+### [Karma](https://www.karmanow.com/)
+**Category:** Shopping & Deals · **Platforms:** Chrome, Firefox, Edge, Safari  
+Tracks wishlist items across retailers and alerts you on price drops and restocks.

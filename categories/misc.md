@@ -43,3 +43,35 @@ Download public Instagram photos and videos directly from your browser.
 ### [Speed Dial 2](https://speeddial2.com/)
 **Category:** Misc · **Platforms:** Chrome, Firefox, Edge  
 Customizable visual bookmarks/new-tab dashboard for your most-used sites.
+
+### [Archive.today](https://archive.today/)
+**Category:** Misc · **Platforms:** Chrome, Firefox, Web  
+Creates permanent, tamper-proof snapshots of webpages—even if the original goes offline.
+
+### [Chrono Download Manager](https://www.chronodownloader.com/)
+**Category:** Misc · **Platforms:** Chrome, Edge  
+Full-featured download manager with batch image/video sniffing and rule-based file sorting.
+
+### [DownThemAll!](https://www.downthemall.net/)
+**Category:** Misc · **Platforms:** Chrome, Firefox, Edge  
+Open-source mass downloader that grabs all links, images, or media on a page with regex filters.
+
+### [Earth View from Google Earth](https://earthview.withgoogle.com/)
+**Category:** Misc · **Platforms:** Chrome  
+Displays stunning satellite landscapes from Google Earth on every new browser tab.
+
+### [Feedbro](https://nodetics.com/feedbro/)
+**Category:** Misc · **Platforms:** Chrome, Firefox, Edge  
+Built-in local RSS, Atom, and RDF feed reader that works right in your browser without cloud accounts.
+
+### [RSSHub Radar](https://github.com/DIYgod/RSSHub-Radar)
+**Category:** Misc · **Platforms:** Chrome, Firefox, Edge  
+Automatically discovers RSS feeds and generates RSSHub routes for sites that lack native feeds.
+
+### [Shazam](https://www.shazam.com/apps)
+**Category:** Misc · **Platforms:** Chrome  
+Identifies any song playing in a browser tab—from YouTube, Twitch, or embedded players—in seconds.
+
+### [Speedtest by Ookla](https://www.speedtest.net/apps/chrome)
+**Category:** Misc · **Platforms:** Chrome  
+Measures your real-time ping, download, and upload speeds directly from the browser toolbar.

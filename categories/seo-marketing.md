@@ -45,3 +45,27 @@ Highlights nofollow links on any page so you can spot link-building opportunitie
 ### [Woorank](https://www.woorank.com/)
 **Category:** SEO & Marketing · **Platforms:** Chrome  
 Quick-glance SEO health score with actionable recommendations for any site.
+
+### [Ahrefs SEO Toolbar](https://ahrefs.com/toolbar)
+**Category:** SEO & Marketing · **Platforms:** Chrome, Firefox  
+Free on-page SEO report, broken link checker, redirect tracer, and SERP country switcher.
+
+### [Glimpse](https://meetglimpse.com/)
+**Category:** SEO & Marketing · **Platforms:** Chrome  
+Supercharges Google Trends with search volume data, long-tail keywords, and topic maps (free tier).
+
+### [Hreflang Tag Checker](https://www.aleydasolis.com/english/international-seo-tools/hreflang-tags-generator/)
+**Category:** SEO & Marketing · **Platforms:** Chrome, Web  
+Validates `hreflang` international SEO annotations and detects missing return tags.
+
+### [Link Redirect Trace](https://www.linkresearchtools.com/tools/link-redirect-trace-extension/)
+**Category:** SEO & Marketing · **Platforms:** Chrome  
+Traces full HTTP redirect chains (301, 302, meta refresh, JS) and checks `rel=canonical` headers.
+
+### [Ubersuggest](https://neilpatel.com/ubersuggest/)
+**Category:** SEO & Marketing · **Platforms:** Chrome  
+Displays keyword search volume, CPC, and domain traffic estimates right inside Google search (free tier).
+
+### [View Rendered Source](https://chromewebstore.google.com/detail/view-rendered-source/ejgngohbdedoabanmclafpkoogegdpob)
+**Category:** SEO & Marketing · **Platforms:** Chrome  
+Compares raw HTML against JavaScript-rendered DOM so you can spot client-side SEO issues.

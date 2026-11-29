@@ -77,3 +77,79 @@ Forces sites to load over HTTPS whenever possible, reducing man-in-the-middle ri
 ### [uBlock Origin Lite](https://chromewebstore.google.com/detail/ublock-origin-lite)
 **Category:** Privacy & Security · **Platforms:** Chrome  
 Manifest V3-compliant lightweight ad/tracker blocker built for the new Chrome extension standard.
+
+### [AdGuard AdBlocker](https://adguard.com/en/adguard-browser-extension/overview.html)
+**Category:** Privacy & Security · **Platforms:** Chrome, Firefox, Edge, Safari  
+Open-source ad, tracker, and annoyance blocker with custom filter list support.
+
+### [CanvasBlocker](https://addons.mozilla.org/firefox/addon/canvasblocker/)
+**Category:** Privacy & Security · **Platforms:** Firefox  
+Prevents websites from using HTML5 Canvas, Audio, and WebGL APIs to fingerprint your browser.
+
+### [Chameleon](https://sereneblue.github.io/chameleon/)
+**Category:** Privacy & Security · **Platforms:** Firefox  
+Spoofs your browser profile, headers, screen size, and timezone to resist fingerprinting.
+
+### [Consent-O-Matic](https://consentomatic.au.dk/)
+**Category:** Privacy & Security · **Platforms:** Chrome, Firefox, Edge, Safari  
+Automatically answers GDPR cookie consent pop-ups with the most privacy-preserving options.
+
+### [Disconnect](https://disconnect.me/)
+**Category:** Privacy & Security · **Platforms:** Chrome, Firefox, Edge, Safari  
+Visualizes and blocks invisible third-party tracking requests to speed up page loads.
+
+### [Facebook Container](https://addons.mozilla.org/firefox/addon/facebook-container/)
+**Category:** Privacy & Security · **Platforms:** Firefox  
+Isolates Facebook and Meta-owned domains into a separate container to stop cross-site tracking.
+
+### [I still don't care about cookies](https://github.com/OhMyGuus/I-Still-Dont-Care-About-Cookies)
+**Category:** Privacy & Security · **Platforms:** Chrome, Firefox, Edge  
+Open-source, community-maintained fork that hides annoying cookie consent banners automatically.
+
+### [LibRedirect](https://libredirect.github.io/)
+**Category:** Privacy & Security · **Platforms:** Chrome, Firefox  
+Automatically redirects YouTube, Twitter, Reddit, and other sites to privacy-friendly frontends.
+
+### [LocalCDN](https://www.localcdn.org/)
+**Category:** Privacy & Security · **Platforms:** Chrome, Firefox, Edge  
+Emulates common CDN frameworks locally to block third-party CDN tracking without breaking sites.
+
+### [Port Authority](https://github.com/ACK-J/Port_Authority)
+**Category:** Privacy & Security · **Platforms:** Firefox  
+Blocks websites from running covert localhost port scans against your machine.
+
+### [Privacy Redirect](https://github.com/SimonBrazell/privacy-redirect)
+**Category:** Privacy & Security · **Platforms:** Chrome, Firefox  
+Redirects popular platforms to open-source, privacy-respecting alternatives like Invidious and Nitter.
+
+### [Proton Pass](https://proton.me/pass)
+**Category:** Privacy & Security · **Platforms:** Chrome, Firefox, Edge, Brave, Safari  
+Open-source, end-to-end encrypted password manager with built-in email aliases on the free tier.
+
+### [Redirector](https://einaregilsson.com/redirector/)
+**Category:** Privacy & Security · **Platforms:** Chrome, Firefox, Edge  
+Create custom regex or wildcard rules to automatically redirect URLs as you browse.
+
+### [SimpleLogin](https://simplelogin.io/)
+**Category:** Privacy & Security · **Platforms:** Chrome, Firefox, Safari  
+Generate disposable email aliases on the fly to protect your real inbox from spam and leaks.
+
+### [Skip Redirect](https://github.com/sblask/webextension-skip-redirect)
+**Category:** Privacy & Security · **Platforms:** Chrome, Firefox  
+Extracts the final destination from intermediary tracking/redirect URLs and skips the middleman.
+
+### [Snowflake](https://snowflake.torproject.org/)
+**Category:** Privacy & Security · **Platforms:** Chrome, Firefox, Edge  
+Turns your browser into a lightweight Tor proxy to help users in censored regions access the open web.
+
+### [Temporary Containers](https://addons.mozilla.org/firefox/addon/temporary-containers/)
+**Category:** Privacy & Security · **Platforms:** Firefox  
+Opens tabs in disposable isolated containers that wipe their cookies and storage when closed.
+
+### [Terms of Service; Didn't Read](https://tosdr.org/)
+**Category:** Privacy & Security · **Platforms:** Chrome, Firefox, Edge, Safari  
+Grades websites from A to E by summarizing their terms of service and privacy policies.
+
+### [Unshorten.link](https://unshorten.link/)
+**Category:** Privacy & Security · **Platforms:** Chrome, Firefox  
+Expands shortened URLs and strips tracking parameters before you visit the target page.

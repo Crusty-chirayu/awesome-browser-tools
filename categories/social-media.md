@@ -37,3 +37,27 @@ Open-source tool to mass-unfollow on social platforms in bulk.
 ### [Tab Session Manager](https://chromewebstore.google.com/detail/tab-session-manager)
 **Category:** Social Media · **Platforms:** Chrome, Firefox, Edge  
 Save and restore browsing sessions across devices, useful for social research/monitoring.
+
+### [Control Panel for Twitter](https://controlpanelfortwitter.com/)
+**Category:** Social Media · **Platforms:** Chrome, Firefox, Edge, Safari  
+Open-source extension that removes algorithmic clutter, promotes chronological feeds, and hides "For You" tabs.
+
+### [DF Tube (Distraction Free for YouTube)](https://github.com/elliotmatson/df-youtube)
+**Category:** Social Media · **Platforms:** Chrome, Firefox  
+Hides YouTube's home feed, related videos, and comments so you only watch what you came for.
+
+### [Minimal Theme for Twitter / X](https://typefully.com/minimal-twitter)
+**Category:** Social Media · **Platforms:** Chrome, Firefox, Edge, Safari  
+Clean, distraction-free UI overhaul for X/Twitter with customizable timeline width and hidden trends.
+
+### [Old Reddit Redirect](https://github.com/tom-james-watson/old-reddit-redirect)
+**Category:** Social Media · **Platforms:** Chrome, Firefox  
+Automatically redirects Reddit links to the fast, classic `old.reddit.com` interface.
+
+### [Reddit Enhancement Suite (RES)](https://redditenhancementsuite.com/)
+**Category:** Social Media · **Platforms:** Chrome, Firefox, Edge  
+Open-source power-user suite adding keyboard navigation, taggers, and dark mode to classic Reddit.
+
+### [Sink It for Reddit](https://gosinkit.com/)
+**Category:** Social Media · **Platforms:** Chrome, Firefox, Safari  
+Cleans up Reddit's mobile and desktop web UI, blocks nag banners, and filters unwanted feeds.
