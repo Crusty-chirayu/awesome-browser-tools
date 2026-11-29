@@ -26,11 +26,16 @@ body:
         - Privacy & Security
         - Developer Tools
         - AI Tools
+        - Zero-Install Browser Web Apps
         - Design & Color
         - SEO & Marketing
         - Shopping & Deals
         - Accessibility
         - Social Media
+        - Video, Audio & Media
+        - Writing, Reading & Research
+        - OSINT, Security & Networking
+        - Learning, Coding & Languages
         - Misc / Other
     validations:
       required: true

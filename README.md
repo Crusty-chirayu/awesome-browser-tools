@@ -7,7 +7,7 @@
   <a href="#contributing"><img src="https://img.shields.io/badge/PRs-welcome-6366F1?style=for-the-badge" alt="PRs Welcome" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-14B8A6?style=for-the-badge" alt="MIT License" /></a>
   <img src="https://img.shields.io/badge/100%25-Free%20Tools%20Only-6366F1?style=for-the-badge" alt="100% Free Tools Only" />
-  <img src="https://img.shields.io/badge/460%2B-Tools%20Listed-14B8A6?style=for-the-badge" alt="460+ Tools Listed" />
+  <img src="https://img.shields.io/badge/490%2B-Tools%20Listed-14B8A6?style=for-the-badge" alt="490+ Tools Listed" />
   <a href="https://github.com/Crusty-chirayu/awesome-browser-tools/stargazers"><img src="https://img.shields.io/github/stars/Crusty-chirayu/awesome-browser-tools?style=for-the-badge&amp;color=6366F1" alt="GitHub Stars" /></a>
   <a href="https://chirayu.dpdns.org"><img src="https://img.shields.io/badge/Maintained%20by-Chirayu-14B8A6?style=for-the-badge" alt="Maintained by Chirayu" /></a>
 </p>
@@ -23,8 +23,8 @@
 
 | Category | Tools | What's Inside |
 | :--- | :---: | :--- |
-| [🧩 Productivity](categories/productivity.md) | 42 | Tab managers, Vim navigation, web clippers, focus blockers, and time trackers |
-| [👨‍💻 Developer Tools](categories/developer-tools.md) | 39 | DevTools extensions, API interceptors, JSON formatters, GitHub enhancers, and userscripts |
+| [🧩 Productivity](categories/productivity.md) | 44 | Tab managers, Vim navigation, web clippers, OCR, table capture, and focus blockers |
+| [👨‍💻 Developer Tools](categories/developer-tools.md) | 43 | DevTools extensions, API interceptors, web scrapers, GitHub enhancers, and userscripts |
 | [🔒 Privacy & Security](categories/privacy-security.md) | 38 | Ad/tracker blockers, anti-fingerprinting, cookie isolation, password managers, and VPNs |
 | [🤖 AI Tools](categories/ai-tools.md) | 30 | Open-source AI agents, local Ollama sidebars, translation, and writing/meeting copilots |
 | [🌐 Zero-Install Browser Web Apps](categories/web-tools-no-install.md) | 27 | Client-side utilities, diagramming, image compression, regex testers, and browser IDEs |
@@ -35,7 +35,9 @@
 | [🛍️ Shopping & Deals](categories/shopping-deals.md) | 14 | Price history trackers, coupon finders, and seller-rating analyzers |
 | [📱 Social Media](categories/social-media.md) | 15 | Distraction removers, feed blockers, Reddit/X UI cleanups, and session tools |
 | [🎬 Video, Audio & Media](categories/video-audio-media.md) | 15 | SponsorBlock, DeArrow, Twitch enhancements, volume boosters, and speed controllers |
-| [📖 Writing, Reading & Research](categories/writing-reading-research.md) | 14 | Citation managers, open-access paper finders, web annotators, and reader modes |
+| [📖 Writing, Reading & Research](categories/writing-reading-research.md) | 16 | Citation managers, open-access paper finders, Markdown clippers, OCR, and reader modes |
+| [🕵️ OSINT, Security & Networking](categories/osint-networking.md) | 10 | Shodan, Mitaka, FoxyProxy, reverse image search, EXIF viewers, and VirusTotal lookups |
+| [🎓 Learning, Coding & Languages](categories/learning-coding.md) | 10 | LeetHub, Language Reactor, developer cheat sheets, flashcards, and coding roadmaps |
 | [🧭 Open-Source References & Ecosystem](categories/awesome-references.md) | 14+ | Official extension stores, privacy leak testers, web docs, and related awesome lists |
 | [🆕 Addition List 1](categories/addition-list-1.md) | 152 | Community-curated batch of 152 essential cross-category browser tools |
 
@@ -49,6 +51,7 @@ Not sure where to begin? Start with these battle-tested, 100% free combinations:
 - **🛠️ The Developer Starter Pack:** [Refined GitHub](https://github.com/refined-github/refined-github) + [Requestly](https://requestly.com/) + [JSON Formatter](https://github.com/callumlocke/json-formatter) + [Wappalyzer](https://www.wappalyzer.com/) + [React Developer Tools](https://react.dev/learn/react-developer-tools)
 - **🌐 The Zero-Install Web Toolbox:** [IT-Tools](https://it-tools.tech/) + [CyberChef](https://gchq.github.io/CyberChef/) + [Excalidraw](https://excalidraw.com/) + [Photopea](https://www.photopea.com/) + [Squoosh](https://squoosh.app/) + [PairDrop](https://pairdrop.net/)
 - **🎓 The Student & Researcher Pack:** [Zotero Connector](https://www.zotero.org/download/connectors) + [Unpaywall](https://unpaywall.org/) + [Hypothesis](https://web.hypothes.is/) + [Obsidian Web Clipper](https://obsidian.md/clipper) + [SponsorBlock](https://sponsor.ajay.app/)
+- **🕵️ The OSINT & Recon Pack:** [Mitaka](https://github.com/ninoseki/mitaka) + [Shodan](https://www.shodan.io/) + [FoxyProxy](https://getfoxyproxy.org/) + [Search by Image](https://github.com/dessant/search-by-image) + [SingleFile](https://github.com/gildas-lormeau/SingleFile)
 
 ---
 
