@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="100%" height="100%" role="img" aria-label="Essential Starter Packs Architecture">
+  <defs>
+    <linearGradient id="hubGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#090D16" />
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+
+  <rect x="8" y="8" width="1184" height="204" rx="16" fill="url(#hubGrad)" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- Top Flow Line -->
+  <line x1="120" y1="54" x2="1080" y2="54" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 6">
+    <animate attributeName="stroke-dashoffset" values="24;0" dur="1.6s" repeatCount="indefinite" />
+  </line>
+
+  <!-- Pack 1: Privacy -->
+  <g transform="translate(28, 34)">
+    <rect width="212" height="154" rx="12" fill="#0B1120" stroke="#6366F1" stroke-width="1.3" />
+    <circle cx="24" cy="24" r="5" fill="#6366F1">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <text x="38" y="28" fill="#C7D2FE" font-size="12" font-weight="700" class="mono">PRIVACY PACK</text>
+    <text x="18" y="58" fill="#E2E8F0" font-size="12.5" class="sans">• uBlock Origin / Lite</text>
+    <text x="18" y="80" fill="#E2E8F0" font-size="12.5" class="sans">• Bitwarden Vault</text>
+    <text x="18" y="102" fill="#E2E8F0" font-size="12.5" class="sans">• ClearURLs + LocalCDN</text>
+    <text x="18" y="124" fill="#E2E8F0" font-size="12.5" class="sans">• Consent-O-Matic</text>
+  </g>
+
+  <!-- Pack 2: Developer -->
+  <g transform="translate(260, 34)">
+    <rect width="212" height="154" rx="12" fill="#0B1120" stroke="#14B8A6" stroke-width="1.3" />
+    <circle cx="24" cy="24" r="5" fill="#14B8A6">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+    <text x="38" y="28" fill="#99F6E4" font-size="12" font-weight="700" class="mono">DEVELOPER PACK</text>
+    <text x="18" y="58" fill="#E2E8F0" font-size="12.5" class="sans">• Refined GitHub</text>
+    <text x="18" y="80" fill="#E2E8F0" font-size="12.5" class="sans">• Requestly + ModHeader</text>
+    <text x="18" y="102" fill="#E2E8F0" font-size="12.5" class="sans">• JSON Formatter</text>
+    <text x="18" y="124" fill="#E2E8F0" font-size="12.5" class="sans">• Wappalyzer + React</text>
+  </g>
+
+  <!-- Pack 3: Zero-Install -->
+  <g transform="translate(492, 34)">
+    <rect width="216" height="154" rx="12" fill="#0B1120" stroke="#F59E0B" stroke-width="1.3" />
+    <circle cx="24" cy="24" r="5" fill="#F59E0B">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite" />
+    </circle>
+    <text x="38" y="28" fill="#FDE68A" font-size="12" font-weight="700" class="mono">ZERO-INSTALL WEB</text>
+    <text x="18" y="58" fill="#E2E8F0" font-size="12.5" class="sans">• IT-Tools + OmniTools</text>
+    <text x="18" y="80" fill="#E2E8F0" font-size="12.5" class="sans">• CyberChef (GCHQ)</text>
+    <text x="18" y="102" fill="#E2E8F0" font-size="12.5" class="sans">• Excalidraw + Photopea</text>
+    <text x="18" y="124" fill="#E2E8F0" font-size="12.5" class="sans">• Squoosh + PairDrop</text>
+  </g>
+
+  <!-- Pack 4: Researcher -->
+  <g transform="translate(728, 34)">
+    <rect width="212" height="154" rx="12" fill="#0B1120" stroke="#8B5CF6" stroke-width="1.3" />
+    <circle cx="24" cy="24" r="5" fill="#8B5CF6">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite" />
+    </circle>
+    <text x="38" y="28" fill="#DDD6FE" font-size="12" font-weight="700" class="mono">RESEARCHER PACK</text>
+    <text x="18" y="58" fill="#E2E8F0" font-size="12.5" class="sans">• Zotero Connector</text>
+    <text x="18" y="80" fill="#E2E8F0" font-size="12.5" class="sans">• Unpaywall + Hypothesis</text>
+    <text x="18" y="102" fill="#E2E8F0" font-size="12.5" class="sans">• Obsidian Web Clipper</text>
+    <text x="18" y="124" fill="#E2E8F0" font-size="12.5" class="sans">• SponsorBlock</text>
+  </g>
+
+  <!-- Pack 5: OSINT -->
+  <g transform="translate(960, 34)">
+    <rect width="212" height="154" rx="12" fill="#0B1120" stroke="#EC4899" stroke-width="1.3" />
+    <circle cx="24" cy="24" r="5" fill="#EC4899">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.8s" repeatCount="indefinite" />
+    </circle>
+    <text x="38" y="28" fill="#FBCFE8" font-size="12" font-weight="700" class="mono">OSINT &amp; RECON</text>
+    <text x="18" y="58" fill="#E2E8F0" font-size="12.5" class="sans">• Mitaka + Sputnik</text>
+    <text x="18" y="80" fill="#E2E8F0" font-size="12.5" class="sans">• Shodan + IPvFoo</text>
+    <text x="18" y="102" fill="#E2E8F0" font-size="12.5" class="sans">• FoxyProxy / ZeroOmega</text>
+    <text x="18" y="124" fill="#E2E8F0" font-size="12.5" class="sans">• SingleFile + Search Img</text>
+  </g>
+</svg>

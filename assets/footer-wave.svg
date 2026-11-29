@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140" width="100%" height="100%" role="img" aria-label="Footer — Chirayu Babu Jaysawal">
+  <defs>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.28" />
+      <stop offset="50%" stop-color="#14B8A6" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.28" />
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0.2" />
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+
+  <rect x="8" y="8" width="1184" height="124" rx="16" fill="#070B14" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- Animated Waves -->
+  <path d="M 8 92 Q 300 54 600 92 T 1192 92 L 1192 132 L 8 132 Z" fill="url(#waveGrad1)">
+    <animate attributeName="d"
+      values="M 8 92 Q 300 54 600 92 T 1192 92 L 1192 132 L 8 132 Z;
+              M 8 82 Q 300 116 600 82 T 1192 82 L 1192 132 L 8 132 Z;
+              M 8 92 Q 300 54 600 92 T 1192 92 L 1192 132 L 8 132 Z"
+      dur="7s" repeatCount="indefinite" />
+  </path>
+
+  <path d="M 8 100 Q 300 124 600 96 T 1192 100 L 1192 132 L 8 132 Z" fill="url(#waveGrad2)">
+    <animate attributeName="d"
+      values="M 8 100 Q 300 124 600 96 T 1192 100 L 1192 132 L 8 132 Z;
+              M 8 92 Q 300 66 600 100 T 1192 92 L 1192 132 L 8 132 Z;
+              M 8 100 Q 300 124 600 96 T 1192 100 L 1192 132 L 8 132 Z"
+      dur="5.5s" repeatCount="indefinite" />
+  </path>
+
+  <text x="600" y="54" fill="#F8FAFC" font-size="16" font-weight="700" text-anchor="middle" class="sans">
+    Built for the Open-Source Community by Chirayu Babu Jaysawal
+  </text>
+  <text x="600" y="78" fill="#2DD4BF" font-size="12.5" text-anchor="middle" class="mono">
+    chirayu.dpdns.org  •  github.com/Crusty-chirayu/awesome-browser-tools  •  MIT License
+  </text>
+</svg>

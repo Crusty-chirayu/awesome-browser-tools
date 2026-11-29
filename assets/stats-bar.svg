@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="100%" height="100%" role="img" aria-label="Repository Telemetry Stats">
+  <defs>
+    <linearGradient id="bar1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#2DD4BF" />
+    </linearGradient>
+    <linearGradient id="bar2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14B8A6" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <linearGradient id="bar3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#EC4899" />
+    </linearGradient>
+    <linearGradient id="bar4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+
+  <!-- Card 1 -->
+  <g transform="translate(8, 10)">
+    <rect width="282" height="110" rx="14" fill="#0B1120" stroke="#1E293B" stroke-width="1.5" />
+    <text x="22" y="34" fill="#94A3B8" font-size="11.5" font-weight="700" letter-spacing="1.2" class="mono">CURATED TOOLS</text>
+    <text x="22" y="72" fill="#F8FAFC" font-size="34" font-weight="800" class="sans">490+</text>
+    <text x="122" y="70" fill="#2DD4BF" font-size="12.5" font-weight="600" class="mono">verified entries</text>
+    <rect x="22" y="88" width="238" height="5" rx="2.5" fill="#1E293B" />
+    <rect x="22" y="88" width="210" height="5" rx="2.5" fill="url(#bar1)">
+      <animate attributeName="width" values="40;224;210" dur="2.2s" fill="freeze" />
+    </rect>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(308, 10)">
+    <rect width="282" height="110" rx="14" fill="#0B1120" stroke="#1E293B" stroke-width="1.5" />
+    <text x="22" y="34" fill="#94A3B8" font-size="11.5" font-weight="700" letter-spacing="1.2" class="mono">CATEGORIES</text>
+    <text x="22" y="72" fill="#F8FAFC" font-size="34" font-weight="800" class="sans">16</text>
+    <text x="76" y="70" fill="#38BDF8" font-size="12.5" font-weight="600" class="mono">specialized hubs</text>
+    <rect x="22" y="88" width="238" height="5" rx="2.5" fill="#1E293B" />
+    <rect x="22" y="88" width="196" height="5" rx="2.5" fill="url(#bar2)">
+      <animate attributeName="width" values="30;210;196" dur="2.4s" fill="freeze" />
+    </rect>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(608, 10)">
+    <rect width="282" height="110" rx="14" fill="#0B1120" stroke="#1E293B" stroke-width="1.5" />
+    <text x="22" y="34" fill="#94A3B8" font-size="11.5" font-weight="700" letter-spacing="1.2" class="mono">PRICING MODEL</text>
+    <text x="22" y="72" fill="#F8FAFC" font-size="34" font-weight="800" class="sans">100%</text>
+    <text x="122" y="70" fill="#C4B5FD" font-size="12.5" font-weight="600" class="mono">free / free-tier</text>
+    <rect x="22" y="88" width="238" height="5" rx="2.5" fill="#1E293B" />
+    <rect x="22" y="88" width="238" height="5" rx="2.5" fill="url(#bar3)">
+      <animate attributeName="width" values="50;238" dur="2.6s" fill="freeze" />
+    </rect>
+  </g>
+
+  <!-- Card 4 -->
+  <g transform="translate(908, 10)">
+    <rect width="284" height="110" rx="14" fill="#0B1120" stroke="#1E293B" stroke-width="1.5" />
+    <text x="22" y="34" fill="#94A3B8" font-size="11.5" font-weight="700" letter-spacing="1.2" class="mono">AFFILIATE SPAM</text>
+    <text x="22" y="72" fill="#F8FAFC" font-size="34" font-weight="800" class="sans">0</text>
+    <text x="58" y="70" fill="#34D399" font-size="12.5" font-weight="600" class="mono">weekly link checks</text>
+    <rect x="22" y="88" width="240" height="5" rx="2.5" fill="#1E293B" />
+    <rect x="22" y="88" width="240" height="5" rx="2.5" fill="url(#bar4)">
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="3s" repeatCount="indefinite" />
+    </rect>
+  </g>
+</svg>
