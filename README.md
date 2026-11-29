@@ -19,6 +19,9 @@
   <a href="LICENSE">
     <img src="https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge&amp;labelColor=0B1120" alt="MIT License" />
   </a>
+  <a href="https://crusty-chirayu.github.io/awesome-browser-tools/">
+    <img src="https://img.shields.io/badge/Live%20Web%20Launcher-Launch%20App-14B8A6?style=for-the-badge&amp;labelColor=0B1120" alt="Live Web Launcher" />
+  </a>
   <a href="https://chirayu.dpdns.org">
     <img src="https://img.shields.io/badge/Portfolio-chirayu.dpdns.org-2DD4BF?style=for-the-badge&amp;labelColor=0B1120" alt="Chirayu Portfolio" />
   </a>
@@ -26,6 +29,7 @@
 
 <!-- Quick Navigation -->
 <p align="center">
+  <a href="https://crusty-chirayu.github.io/awesome-browser-tools/"><strong>🚀 Live Web Launcher</strong></a> •
   <a href="#-category-directory"><strong>📚 Categories</strong></a> •
   <a href="#-essential-starter-packs"><strong>⚡ Starter Packs</strong></a> •
   <a href="#-featured-highlights"><strong>🔥 Highlights</strong></a> •

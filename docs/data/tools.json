@@ -1,0 +1,6010 @@
+{
+  "generatedAt": "2026-11-29T11:54:27.153Z",
+  "totalRawEntries": 490,
+  "uniqueToolsCount": 368,
+  "categories": [
+    {
+      "slug": "productivity",
+      "name": "Productivity",
+      "icon": "🧩",
+      "count": 42
+    },
+    {
+      "slug": "developer-tools",
+      "name": "Developer Tools",
+      "icon": "👨‍💻",
+      "count": 41
+    },
+    {
+      "slug": "privacy-security",
+      "name": "Privacy & Security",
+      "icon": "🔒",
+      "count": 38
+    },
+    {
+      "slug": "ai-tools",
+      "name": "AI Tools",
+      "icon": "🤖",
+      "count": 30
+    },
+    {
+      "slug": "web-tools-no-install",
+      "name": "Zero-Install Web Apps",
+      "icon": "🌐",
+      "count": 27
+    },
+    {
+      "slug": "accessibility",
+      "name": "Accessibility",
+      "icon": "♿",
+      "count": 21
+    },
+    {
+      "slug": "design-color",
+      "name": "Design & Color",
+      "icon": "🎨",
+      "count": 20
+    },
+    {
+      "slug": "misc",
+      "name": "Misc",
+      "icon": "🗂️",
+      "count": 16
+    },
+    {
+      "slug": "seo-marketing",
+      "name": "SEO & Marketing",
+      "icon": "📈",
+      "count": 17
+    },
+    {
+      "slug": "social-media",
+      "name": "Social Media",
+      "icon": "📱",
+      "count": 13
+    },
+    {
+      "slug": "video-audio-media",
+      "name": "Video, Audio & Media",
+      "icon": "🎬",
+      "count": 14
+    },
+    {
+      "slug": "writing-reading-research",
+      "name": "Writing & Research",
+      "icon": "📖",
+      "count": 14
+    },
+    {
+      "slug": "shopping-deals",
+      "name": "Shopping & Deals",
+      "icon": "🛍️",
+      "count": 14
+    },
+    {
+      "slug": "osint-networking",
+      "name": "OSINT & Networking",
+      "icon": "🕵️",
+      "count": 10
+    },
+    {
+      "slug": "learning-coding",
+      "name": "Learning & Coding",
+      "icon": "🎓",
+      "count": 10
+    },
+    {
+      "slug": "addition-list-1",
+      "name": "Community Batch",
+      "icon": "🆕",
+      "count": 41
+    }
+  ],
+  "tools": [
+    {
+      "id": "accessibility-bionic-reading",
+      "name": "Bionic Reading",
+      "url": "https://chromewebstore.google.com/detail/bionic-reading",
+      "domain": "chromewebstore.google.com",
+      "category": "Accessibility",
+      "categorySlug": "accessibility",
+      "categoryIcon": "♿",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Bolds the first part of each word to guide the eye and speed up reading.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "accessibility-high-contrast",
+      "name": "High Contrast",
+      "url": "https://chromewebstore.google.com/detail/high-contrast",
+      "domain": "chromewebstore.google.com",
+      "category": "Accessibility",
+      "categorySlug": "accessibility",
+      "categoryIcon": "♿",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Applies high-contrast color filters to any webpage for low-vision users.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "accessibility-read-aloud",
+      "name": "Read Aloud",
+      "url": "https://readaloud.app/",
+      "domain": "readaloud.app",
+      "category": "Accessibility",
+      "categorySlug": "accessibility",
+      "categoryIcon": "♿",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Free text-to-speech extension that reads webpage content aloud in many languages.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "accessibility-dark-reader",
+      "name": "Dark Reader",
+      "url": "https://darkreader.org/",
+      "domain": "darkreader.org",
+      "category": "Accessibility",
+      "categorySlug": "accessibility",
+      "categoryIcon": "♿",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Safari"
+      ],
+      "description": "Generates dark mode for every website, with brightness/contrast controls.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "accessibility-helperbird",
+      "name": "Helperbird",
+      "url": "https://helperbird.com/",
+      "domain": "helperbird.com",
+      "category": "Accessibility",
+      "categorySlug": "accessibility",
+      "categoryIcon": "♿",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "All-in-one accessibility toolkit: text-to-speech, dyslexia fonts, reading rulers, and color overlays.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "accessibility-read-write",
+      "name": "Read&Write",
+      "url": "https://www.texthelp.com/products/read-and-write-education/",
+      "domain": "texthelp.com",
+      "category": "Accessibility",
+      "categorySlug": "accessibility",
+      "categoryIcon": "♿",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Literacy support toolbar with text-to-speech, word prediction, and translation (free for basic use).",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "accessibility-speech-to-text",
+      "name": "Speech to Text",
+      "url": "https://chromewebstore.google.com/detail/speech-to-text",
+      "domain": "chromewebstore.google.com",
+      "category": "Accessibility",
+      "categorySlug": "accessibility",
+      "categoryIcon": "♿",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Dictate text into any web form using your browser's speech recognition.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "accessibility-visor-color-blindness-simulator",
+      "name": "Visor - Color Blindness Simulator",
+      "url": "https://chromewebstore.google.com/detail/visor-color-blindness-sim",
+      "domain": "chromewebstore.google.com",
+      "category": "Accessibility",
+      "categorySlug": "accessibility",
+      "categoryIcon": "♿",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Simulates various forms of color blindness to test how your site reads for colorblind users.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "accessibility-high-contrast-alt-dark-mode",
+      "name": "High Contrast Alt: Dark Mode",
+      "url": "https://chromewebstore.google.com/detail/dark-mode",
+      "domain": "chromewebstore.google.com",
+      "category": "Accessibility",
+      "categorySlug": "accessibility",
+      "categoryIcon": "♿",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Site-wide dark mode with adjustable brightness/contrast/sepia filters.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "accessibility-spreeder",
+      "name": "Spreeder",
+      "url": "https://chromewebstore.google.com/detail/spreeder",
+      "domain": "chromewebstore.google.com",
+      "category": "Accessibility",
+      "categorySlug": "accessibility",
+      "categoryIcon": "♿",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "RSVP speed-reading tool that flashes text word-by-word to boost reading speed.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "accessibility-accessibility-insights-for-web",
+      "name": "Accessibility Insights for Web",
+      "url": "https://accessibilityinsights.io/",
+      "domain": "accessibilityinsights.io",
+      "category": "Accessibility",
+      "categorySlug": "accessibility",
+      "categoryIcon": "♿",
+      "platforms": [
+        "Chrome",
+        "Edge"
+      ],
+      "description": "Microsoft's open-source extension for running fast WCAG 2.1/2.2 checks and tab-stop visualizations.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "accessibility-arc-toolkit",
+      "name": "ARC Toolkit",
+      "url": "https://www.tpgi.com/arc-platform/arc-toolkit/",
+      "domain": "tpgi.com",
+      "category": "Accessibility",
+      "categorySlug": "accessibility",
+      "categoryIcon": "♿",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "DevTools extension from TPGi that audits pages against WCAG criteria and highlights DOM issues.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "accessibility-axe-devtools",
+      "name": "axe DevTools",
+      "url": "https://www.deque.com/axe/devtools/",
+      "domain": "deque.com",
+      "category": "Accessibility",
+      "categorySlug": "accessibility",
+      "categoryIcon": "♿",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Industry-standard automated accessibility testing inside DevTools with guided issue fixes (free tier).",
+      "isOpenSource": false,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "accessibility-colorblindly",
+      "name": "Colorblindly",
+      "url": "https://github.com/nicksherman/colorblindly",
+      "domain": "github.com",
+      "category": "Accessibility",
+      "categorySlug": "accessibility",
+      "categoryIcon": "♿",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Simulates 8 types of color vision deficiency so designers can verify accessible color contrast.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "accessibility-funkify",
+      "name": "Funkify",
+      "url": "https://www.funkify.org/",
+      "domain": "funkify.org",
+      "category": "Accessibility",
+      "categorySlug": "accessibility",
+      "categoryIcon": "♿",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Disability simulator for experiencing the web with dyslexia, tremor, tunnel vision, and blurry sight (free tier).",
+      "isOpenSource": false,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "accessibility-headingsmap",
+      "name": "HeadingsMap",
+      "url": "https://www.headingsmap.com/",
+      "domain": "headingsmap.com",
+      "category": "Accessibility",
+      "categorySlug": "accessibility",
+      "categoryIcon": "♿",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Generates a document outline of HTML headings (`h1`–`h6`) and ARIA landmarks to catch hierarchy errors.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "accessibility-ibm-equal-access-accessibility-checker",
+      "name": "IBM Equal Access Accessibility Checker",
+      "url": "https://www.ibm.com/able/toolkit/tools/",
+      "domain": "ibm.com",
+      "category": "Accessibility",
+      "categorySlug": "accessibility",
+      "categoryIcon": "♿",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Open-source accessibility scanner from IBM that pinpoints WCAG violations in DevTools.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "accessibility-just-read",
+      "name": "Just Read",
+      "url": "https://justread.link/",
+      "domain": "justread.link",
+      "category": "Accessibility",
+      "categorySlug": "accessibility",
+      "categoryIcon": "♿",
+      "platforms": [
+        "Chrome",
+        "Edge"
+      ],
+      "description": "One-click distraction-free reader mode that strips ads, pop-ups, and clutter (free tier).",
+      "isOpenSource": false,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "accessibility-opendyslexic",
+      "name": "OpenDyslexic",
+      "url": "https://opendyslexic.org/",
+      "domain": "opendyslexic.org",
+      "category": "Accessibility",
+      "categorySlug": "accessibility",
+      "categoryIcon": "♿",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Overrides webpage fonts with the open-source OpenDyslexic typeface to improve readability.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "accessibility-silktide-accessibility-checker",
+      "name": "Silktide Accessibility Checker",
+      "url": "https://silktide.com/toolbar/",
+      "domain": "silktide.com",
+      "category": "Accessibility",
+      "categorySlug": "accessibility",
+      "categoryIcon": "♿",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Audits pages for 200+ WCAG checks and includes built-in screen reader and dyslexia simulators.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "accessibility-wave-evaluation-tool",
+      "name": "WAVE Evaluation Tool",
+      "url": "https://wave.webaim.org/extension/",
+      "domain": "wave.webaim.org",
+      "category": "Accessibility",
+      "categorySlug": "accessibility",
+      "categoryIcon": "♿",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "WebAIM's visual accessibility evaluator that injects inline icons for contrast, ARIA, and structure errors.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "ai-tools-claude",
+      "name": "Claude",
+      "url": "https://claude.ai/",
+      "domain": "claude.ai",
+      "category": "AI Tools",
+      "categorySlug": "ai-tools",
+      "categoryIcon": "🤖",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Web"
+      ],
+      "description": "Anthropic's AI assistant — free tier available for chat, writing, and coding help.",
+      "isOpenSource": false,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "ai-tools-grammarly",
+      "name": "Grammarly",
+      "url": "https://www.grammarly.com/",
+      "domain": "grammarly.com",
+      "category": "AI Tools",
+      "categorySlug": "ai-tools",
+      "categoryIcon": "🤖",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Safari"
+      ],
+      "description": "AI-powered grammar and writing assistant that works across most websites.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "ai-tools-merlin-ai-chatbot",
+      "name": "Merlin – AI Chatbot",
+      "url": "https://merlin.foyer.work/",
+      "domain": "merlin.foyer.work",
+      "category": "AI Tools",
+      "categorySlug": "ai-tools",
+      "categoryIcon": "🤖",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Access multiple AI models from a sidebar on any webpage, with a free tier.",
+      "isOpenSource": false,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "ai-tools-perplexity",
+      "name": "Perplexity",
+      "url": "https://www.perplexity.ai/",
+      "domain": "perplexity.ai",
+      "category": "AI Tools",
+      "categorySlug": "ai-tools",
+      "categoryIcon": "🤖",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "AI search engine that cites sources; extension adds quick-search from any tab.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "ai-tools-bard-gemini-for-chrome",
+      "name": "Bard/Gemini for Chrome",
+      "url": "https://gemini.google.com/",
+      "domain": "gemini.google.com",
+      "category": "AI Tools",
+      "categorySlug": "ai-tools",
+      "categoryIcon": "🤖",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Google's Gemini assistant accessible via sidebar/extension for quick queries.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "ai-tools-chatgpt-for-google",
+      "name": "ChatGPT for Google",
+      "url": "https://chromewebstore.google.com/detail/chatgpt-for-google",
+      "domain": "chromewebstore.google.com",
+      "category": "AI Tools",
+      "categorySlug": "ai-tools",
+      "categoryIcon": "🤖",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Displays a ChatGPT response alongside your regular Google search results.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "ai-tools-compose-ai",
+      "name": "Compose AI",
+      "url": "https://www.compose.ai/",
+      "domain": "compose.ai",
+      "category": "AI Tools",
+      "categorySlug": "ai-tools",
+      "categoryIcon": "🤖",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "AI autocomplete and text generation that works inline across Gmail, docs, and social sites.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "ai-tools-harpa-ai",
+      "name": "HARPA AI",
+      "url": "https://harpa.ai/",
+      "domain": "harpa.ai",
+      "category": "AI Tools",
+      "categorySlug": "ai-tools",
+      "categoryIcon": "🤖",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Automates web actions (monitor pages, extract data, summarize) using GPT-based agents.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "ai-tools-monica-ai",
+      "name": "Monica AI",
+      "url": "https://monica.im/",
+      "domain": "monica.im",
+      "category": "AI Tools",
+      "categorySlug": "ai-tools",
+      "categoryIcon": "🤖",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "All-in-one AI copilot for chat, writing, and translation available in a sidebar, with a free tier.",
+      "isOpenSource": false,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "ai-tools-sider",
+      "name": "Sider",
+      "url": "https://sidebar.ai/",
+      "domain": "sidebar.ai",
+      "category": "AI Tools",
+      "categorySlug": "ai-tools",
+      "categoryIcon": "🤖",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "AI sidebar for chatting, summarizing pages, and translating, with multiple free model options.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "ai-tools-tldr-this",
+      "name": "TLDR This",
+      "url": "https://www.tldrthis.com/",
+      "domain": "tldrthis.com",
+      "category": "AI Tools",
+      "categorySlug": "ai-tools",
+      "categoryIcon": "🤖",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "One-click AI summarizer that condenses long articles into a few key sentences.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "ai-tools-wiseone",
+      "name": "Wiseone",
+      "url": "https://www.wiseone.io/",
+      "domain": "wiseone.io",
+      "category": "AI Tools",
+      "categorySlug": "ai-tools",
+      "categoryIcon": "🤖",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "AI reading assistant that explains jargon, summarizes, and fact-checks as you read.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "ai-tools-summarize-tech",
+      "name": "Summarize.tech",
+      "url": "https://www.summarize.tech/",
+      "domain": "summarize.tech",
+      "category": "AI Tools",
+      "categorySlug": "ai-tools",
+      "categoryIcon": "🤖",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "AI summaries of long YouTube videos, broken down by timestamped sections.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "ai-tools-voice-in-voice-typing",
+      "name": "Voice In Voice Typing",
+      "url": "https://voicein.aisoftwear.com/",
+      "domain": "voicein.aisoftwear.com",
+      "category": "AI Tools",
+      "categorySlug": "ai-tools",
+      "categoryIcon": "🤖",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "AI-powered speech-to-text dictation that works in any text field on any site.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "ai-tools-chatgpt",
+      "name": "ChatGPT",
+      "url": "https://chatgpt.com/",
+      "domain": "chatgpt.com",
+      "category": "AI Tools",
+      "categorySlug": "ai-tools",
+      "categoryIcon": "🤖",
+      "platforms": [
+        "Chrome",
+        "Web"
+      ],
+      "description": "OpenAI's conversational AI assistant with web search, coding, and image analysis on the free tier.",
+      "isOpenSource": false,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "ai-tools-deepl-translate",
+      "name": "DeepL Translate",
+      "url": "https://www.deepl.com/en/chrome-extension",
+      "domain": "deepl.com",
+      "category": "AI Tools",
+      "categorySlug": "ai-tools",
+      "categoryIcon": "🤖",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "High-accuracy neural machine translation for reading and writing across web pages (free tier).",
+      "isOpenSource": false,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "ai-tools-glasp",
+      "name": "Glasp",
+      "url": "https://glasp.co/",
+      "domain": "glasp.co",
+      "category": "AI Tools",
+      "categorySlug": "ai-tools",
+      "categoryIcon": "🤖",
+      "platforms": [
+        "Chrome",
+        "Edge",
+        "Safari"
+      ],
+      "description": "Social web highlighter and AI-powered YouTube & article summarizer (free tier).",
+      "isOpenSource": false,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "ai-tools-huggingchat",
+      "name": "HuggingChat",
+      "url": "https://huggingface.co/chat/",
+      "domain": "huggingface.co",
+      "category": "AI Tools",
+      "categorySlug": "ai-tools",
+      "categoryIcon": "🤖",
+      "platforms": [
+        "Web"
+      ],
+      "description": "Free, open-source AI chat interface powered by leading open-weight models like Llama and Mistral.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "ai-tools-immersive-translate",
+      "name": "Immersive Translate",
+      "url": "https://immersivetranslate.com/",
+      "domain": "immersivetranslate.com",
+      "category": "AI Tools",
+      "categorySlug": "ai-tools",
+      "categoryIcon": "🤖",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Safari"
+      ],
+      "description": "Bilingual web page, PDF, and subtitle translator that shows original and translated text side-by-side.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "ai-tools-kilo-code",
+      "name": "Kilo Code",
+      "url": "https://kilo.ai/",
+      "domain": "kilo.ai",
+      "category": "AI Tools",
+      "categorySlug": "ai-tools",
+      "categoryIcon": "🤖",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Open-source, model-agnostic AI sidebar that reads your active tab for research and debugging.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "ai-tools-languagetool",
+      "name": "LanguageTool",
+      "url": "https://languagetool.org/",
+      "domain": "languagetool.org",
+      "category": "AI Tools",
+      "categorySlug": "ai-tools",
+      "categoryIcon": "🤖",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Safari"
+      ],
+      "description": "Open-source multilingual grammar, spelling, and style checker supporting 30+ languages (free tier).",
+      "isOpenSource": true,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "ai-tools-liner",
+      "name": "Liner",
+      "url": "https://getliner.com/",
+      "domain": "getliner.com",
+      "category": "AI Tools",
+      "categorySlug": "ai-tools",
+      "categoryIcon": "🤖",
+      "platforms": [
+        "Chrome",
+        "Edge",
+        "Safari"
+      ],
+      "description": "AI copilot for highlighting web pages, summarizing PDFs, and researching with citations (free tier).",
+      "isOpenSource": false,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "ai-tools-microsoft-copilot",
+      "name": "Microsoft Copilot",
+      "url": "https://copilot.microsoft.com/",
+      "domain": "copilot.microsoft.com",
+      "category": "AI Tools",
+      "categorySlug": "ai-tools",
+      "categoryIcon": "🤖",
+      "platforms": [
+        "Edge",
+        "Web"
+      ],
+      "description": "Microsoft's free AI assistant with live web grounding, image generation, and Edge sidebar integration.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "ai-tools-nanobrowser",
+      "name": "Nanobrowser",
+      "url": "https://nanobrowser.ai/",
+      "domain": "nanobrowser.ai",
+      "category": "AI Tools",
+      "categorySlug": "ai-tools",
+      "categoryIcon": "🤖",
+      "platforms": [
+        "Chrome",
+        "Edge"
+      ],
+      "description": "Open-source AI web automation agent in your side panel with bring-your-own API keys or local LLMs.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "ai-tools-otter-ai",
+      "name": "Otter.ai",
+      "url": "https://otter.ai/",
+      "domain": "otter.ai",
+      "category": "AI Tools",
+      "categorySlug": "ai-tools",
+      "categoryIcon": "🤖",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Real-time AI meeting transcription, speaker identification, and summary notes (free tier).",
+      "isOpenSource": false,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "ai-tools-page-assist",
+      "name": "Page Assist",
+      "url": "https://github.com/n4ze3m/page-assist",
+      "domain": "github.com",
+      "category": "AI Tools",
+      "categorySlug": "ai-tools",
+      "categoryIcon": "🤖",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Open-source sidebar and web UI for chatting with any webpage using your local Ollama models.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "ai-tools-phind",
+      "name": "Phind",
+      "url": "https://www.phind.com/",
+      "domain": "phind.com",
+      "category": "AI Tools",
+      "categorySlug": "ai-tools",
+      "categoryIcon": "🤖",
+      "platforms": [
+        "Web"
+      ],
+      "description": "Developer-focused AI search engine optimized for code generation, debugging, and technical docs.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "ai-tools-poe",
+      "name": "Poe",
+      "url": "https://poe.com/",
+      "domain": "poe.com",
+      "category": "AI Tools",
+      "categorySlug": "ai-tools",
+      "categoryIcon": "🤖",
+      "platforms": [
+        "Web"
+      ],
+      "description": "Unified chat interface to access Claude, GPT, Gemini, and Llama models in one place (free tier).",
+      "isOpenSource": false,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "ai-tools-tactiq",
+      "name": "Tactiq",
+      "url": "https://tactiq.io/",
+      "domain": "tactiq.io",
+      "category": "AI Tools",
+      "categorySlug": "ai-tools",
+      "categoryIcon": "🤖",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Live AI transcription and action-item summaries for Google Meet, Zoom, and MS Teams (free tier).",
+      "isOpenSource": false,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "ai-tools-webchatgpt",
+      "name": "WebChatGPT",
+      "url": "https://github.com/qunash/chatgpt-advanced",
+      "domain": "github.com",
+      "category": "AI Tools",
+      "categorySlug": "ai-tools",
+      "categoryIcon": "🤖",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Open-source extension that augments ChatGPT prompts with live, local web search results.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "design-color-colorzilla",
+      "name": "ColorZilla",
+      "url": "https://www.colorzilla.com/",
+      "domain": "colorzilla.com",
+      "category": "Design & Color",
+      "categorySlug": "design-color",
+      "categoryIcon": "🎨",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Eyedropper and color picker for grabbing any color/gradient directly from a webpage.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "design-color-eye-dropper",
+      "name": "Eye Dropper",
+      "url": "https://chromewebstore.google.com/detail/eye-dropper",
+      "domain": "chromewebstore.google.com",
+      "category": "Design & Color",
+      "categorySlug": "design-color",
+      "categoryIcon": "🎨",
+      "platforms": [
+        "Chrome",
+        "Edge"
+      ],
+      "description": "Lightweight color picker with hex/RGB/HSL output and a color history.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "design-color-fonts-ninja",
+      "name": "Fonts Ninja",
+      "url": "https://www.fonts.ninja/",
+      "domain": "fonts.ninja",
+      "category": "Design & Color",
+      "categorySlug": "design-color",
+      "categoryIcon": "🎨",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Hover over any text to identify the font, weight, and size instantly.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "design-color-whatruns",
+      "name": "WhatRuns",
+      "url": "https://www.whatruns.com/",
+      "domain": "whatruns.com",
+      "category": "Design & Color",
+      "categorySlug": "design-color",
+      "categoryIcon": "🎨",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Detects fonts, frameworks, and design tools used on any site.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "design-color-awesome-screenshot-screen-recorder",
+      "name": "Awesome Screenshot & Screen Recorder",
+      "url": "https://www.awesomescreenshot.com/",
+      "domain": "awesomescreenshot.com",
+      "category": "Design & Color",
+      "categorySlug": "design-color",
+      "categoryIcon": "🎨",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Capture, annotate, and record full-page screenshots or video with a free tier.",
+      "isOpenSource": false,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "design-color-contrast",
+      "name": "Contrast",
+      "url": "https://chromewebstore.google.com/detail/contrast",
+      "domain": "chromewebstore.google.com",
+      "category": "Design & Color",
+      "categorySlug": "design-color",
+      "categoryIcon": "🎨",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Instantly checks color contrast ratios against WCAG accessibility standards.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "design-color-coolors",
+      "name": "Coolors",
+      "url": "https://coolors.co/",
+      "domain": "coolors.co",
+      "category": "Design & Color",
+      "categorySlug": "design-color",
+      "categoryIcon": "🎨",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Generate and lock in color palettes, then grab any palette from a live webpage.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "design-color-css-scan",
+      "name": "CSS Scan",
+      "url": "https://getcssscan.com/",
+      "domain": "getcssscan.com",
+      "category": "Design & Color",
+      "categorySlug": "design-color",
+      "categoryIcon": "🎨",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Hover over any element to see and copy its full CSS instantly.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "design-color-gofullpage",
+      "name": "GoFullPage",
+      "url": "https://gofullpage.com/",
+      "domain": "gofullpage.com",
+      "category": "Design & Color",
+      "categorySlug": "design-color",
+      "categoryIcon": "🎨",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Captures a full-page screenshot in one click, including content below the fold.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "design-color-image-downloader",
+      "name": "Image Downloader",
+      "url": "https://chromewebstore.google.com/detail/image-downloader",
+      "domain": "chromewebstore.google.com",
+      "category": "Design & Color",
+      "categorySlug": "design-color",
+      "categoryIcon": "🎨",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Bulk-download all images from a webpage with filtering by size/type.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "design-color-perfectpixel",
+      "name": "PerfectPixel",
+      "url": "https://www.welldonecode.com/perfectpixel/",
+      "domain": "welldonecode.com",
+      "category": "Design & Color",
+      "categorySlug": "design-color",
+      "categoryIcon": "🎨",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Overlay a design mockup on the live page to pixel-check your implementation.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "design-color-adobe-color",
+      "name": "Adobe Color",
+      "url": "https://color.adobe.com/create/color-wheel",
+      "domain": "color.adobe.com",
+      "category": "Design & Color",
+      "categorySlug": "design-color",
+      "categoryIcon": "🎨",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Extension companion to Adobe's color wheel for grabbing palettes from any site.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "design-color-nimbus-capture",
+      "name": "Nimbus Capture",
+      "url": "https://nimbusweb.me/screenshot.php",
+      "domain": "nimbusweb.me",
+      "category": "Design & Color",
+      "categorySlug": "design-color",
+      "categoryIcon": "🎨",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Fast screenshot/screen-record tool with built-in annotation and cloud storage.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "design-color-brandfetch",
+      "name": "Brandfetch",
+      "url": "https://brandfetch.com/",
+      "domain": "brandfetch.com",
+      "category": "Design & Color",
+      "categorySlug": "design-color",
+      "categoryIcon": "🎨",
+      "platforms": [
+        "Chrome",
+        "Web"
+      ],
+      "description": "Instantly pull official brand logos, color palettes, and typography from any company domain.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "design-color-dimensions",
+      "name": "Dimensions",
+      "url": "https://github.com/mrflix/dimensions",
+      "domain": "github.com",
+      "category": "Design & Color",
+      "categorySlug": "design-color",
+      "categoryIcon": "🎨",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Measures distances between elements on any webpage directly from your mouse cursor.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "design-color-muzli-2",
+      "name": "Muzli 2",
+      "url": "https://muz.li/",
+      "domain": "muz.li",
+      "category": "Design & Color",
+      "categorySlug": "design-color",
+      "categoryIcon": "🎨",
+      "platforms": [
+        "Chrome",
+        "Safari"
+      ],
+      "description": "Turns your new tab into a daily feed of UI/UX, typography, Dribbble, and Behance inspiration.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "design-color-page-ruler-redux",
+      "name": "Page Ruler Redux",
+      "url": "https://github.com/nice-try/page-ruler-redux",
+      "domain": "github.com",
+      "category": "Design & Color",
+      "categorySlug": "design-color",
+      "categoryIcon": "🎨",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Draws an on-page ruler to get exact pixel dimensions and positioning of any element.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "design-color-svg-gobbler",
+      "name": "SVG Gobbler",
+      "url": "https://www.svggobbler.com/",
+      "domain": "svggobbler.com",
+      "category": "Design & Color",
+      "categorySlug": "design-color",
+      "categoryIcon": "🎨",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Finds, previews, optimizes, and downloads every SVG icon or illustration on a webpage.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "design-color-unsplash-instant",
+      "name": "Unsplash Instant",
+      "url": "https://unsplash.com/",
+      "domain": "unsplash.com",
+      "category": "Design & Color",
+      "categorySlug": "design-color",
+      "categoryIcon": "🎨",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Displays curated high-resolution, royalty-free photography on every new browser tab.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "design-color-window-resizer",
+      "name": "Window Resizer",
+      "url": "https://chromewebstore.google.com/detail/window-resizer",
+      "domain": "chromewebstore.google.com",
+      "category": "Design & Color",
+      "categorySlug": "design-color",
+      "categoryIcon": "🎨",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Resizes the browser window to test common desktop, tablet, and mobile viewports.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-json-viewer",
+      "name": "JSON Viewer",
+      "url": "https://chromewebstore.google.com/detail/json-viewer",
+      "domain": "chromewebstore.google.com",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Pretty-prints raw JSON responses in the browser with collapsible trees.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-react-developer-tools",
+      "name": "React Developer Tools",
+      "url": "https://react.dev/learn/react-developer-tools",
+      "domain": "react.dev",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Inspect React component hierarchies, props, and state directly in DevTools.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-wappalyzer",
+      "name": "Wappalyzer",
+      "url": "https://www.wappalyzer.com/",
+      "domain": "wappalyzer.com",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Identifies the tech stack (frameworks, CMS, analytics) any website is built with.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-whatfont",
+      "name": "WhatFont",
+      "url": "https://chromewebstore.google.com/detail/whatfont",
+      "domain": "chromewebstore.google.com",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Click any text on a page to instantly see the font family and size in use.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-colorpick-eyedropper",
+      "name": "ColorPick Eyedropper",
+      "url": "https://chromewebstore.google.com/detail/colorpick-eyedropper",
+      "domain": "chromewebstore.google.com",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Grabs the exact hex value of any pixel on screen, including inside images.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-css-peeper",
+      "name": "CSS Peeper",
+      "url": "https://csspeeper.com/",
+      "domain": "csspeeper.com",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Design-focused CSS inspector — pulls colors, fonts, and assets without opening DevTools.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-editthiscookie",
+      "name": "EditThisCookie",
+      "url": "https://www.editthiscookie.com/",
+      "domain": "editthiscookie.com",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome",
+        "Edge"
+      ],
+      "description": "View, edit, add, and delete browser cookies with a clean UI.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-jsonview",
+      "name": "JSONView",
+      "url": "https://github.com/gildas-lormeau/JSONView-for-Chrome",
+      "domain": "github.com",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Auto-formats raw JSON responses viewed in the browser into readable, collapsible trees.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-lighthouse",
+      "name": "Lighthouse",
+      "url": "https://developer.chrome.com/docs/lighthouse/overview",
+      "domain": "developer.chrome.com",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Google's built-in auditing tool for performance, accessibility, SEO, and best practices.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-modheader",
+      "name": "ModHeader",
+      "url": "https://modheader.com/",
+      "domain": "modheader.com",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Modify HTTP request/response headers on the fly for testing APIs.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-octotree",
+      "name": "Octotree",
+      "url": "https://www.octotree.io/",
+      "domain": "octotree.io",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Adds a file-tree sidebar to GitHub repos for faster code navigation.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-refined-github",
+      "name": "Refined GitHub",
+      "url": "https://github.com/refined-github/refined-github",
+      "domain": "github.com",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Open-source extension that adds dozens of small quality-of-life features to GitHub's UI.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-requestly",
+      "name": "Requestly",
+      "url": "https://requestly.com/",
+      "domain": "requestly.com",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Intercept, modify, redirect, and mock API requests directly in the browser.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-visbug",
+      "name": "VisBug",
+      "url": "https://visbug.web.app/",
+      "domain": "visbug.web.app",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "In-browser visual design/dev tool — edit layout, spacing, and text of any live page.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-web-developer",
+      "name": "Web Developer",
+      "url": "http://chrispederick.com/work/web-developer/",
+      "domain": "chrispederick.com",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Classic toolbar adding dozens of web dev utilities: outline elements, disable JS/CSS, view resized images, and more.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-postman-interceptor",
+      "name": "Postman Interceptor",
+      "url": "https://learning.postman.com/docs/sending-requests/capturing-request-data/interceptor/",
+      "domain": "learning.postman.com",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Captures browser network requests directly into Postman for API testing.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-whatfont-alt-fontanello",
+      "name": "WhatFont Alt: Fontanello",
+      "url": "https://chromewebstore.google.com/detail/fontanello",
+      "domain": "chromewebstore.google.com",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Right-click any text to instantly reveal font family, size, and weight.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-window-resizer-alt-responsive-viewer",
+      "name": "Window Resizer Alt: Responsive Viewer",
+      "url": "https://responsiveviewer.org/",
+      "domain": "responsiveviewer.org",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Shows a page across multiple device viewports side-by-side simultaneously.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-angular-devtools",
+      "name": "Angular DevTools",
+      "url": "https://angular.dev/tools/devtools",
+      "domain": "angular.dev",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Inspects Angular component trees, dependency injection, and change detection performance.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-apollo-client-devtools",
+      "name": "Apollo Client Devtools",
+      "url": "https://www.apollographql.com/docs/react/development-testing/developer-tooling/",
+      "domain": "apollographql.com",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Debugs GraphQL queries, mutations, and normalized Apollo cache state in DevTools.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-builtwith-technology-profiler",
+      "name": "BuiltWith Technology Profiler",
+      "url": "https://builtwith.com/",
+      "domain": "builtwith.com",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Reveals the frameworks, analytics, hosting, and libraries powering any website.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-cookie-editor",
+      "name": "Cookie-Editor",
+      "url": "https://cookie-editor.com/",
+      "domain": "cookie-editor.com",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Safari"
+      ],
+      "description": "Simple, privacy-friendly cookie manager to create, edit, delete, and export cookies per tab.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-daily-dev",
+      "name": "Daily.dev",
+      "url": "https://daily.dev/",
+      "domain": "daily.dev",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Brave"
+      ],
+      "description": "Turns your new tab into a curated developer news feed aggregated from top engineering blogs.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-fake-filler",
+      "name": "Fake Filler",
+      "url": "https://fakefiller.com/",
+      "domain": "fakefiller.com",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Fills all inputs on a form with dummy data in one click for rapid QA testing.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-gitzip-for-github",
+      "name": "GitZip for GitHub",
+      "url": "https://kinolien.github.io/gitzip/",
+      "domain": "kinolien.github.io",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Download any sub-directory or specific files from a GitHub repository as a ZIP without cloning.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-hoppscotch-browser-extension",
+      "name": "Hoppscotch Browser Extension",
+      "url": "https://hoppscotch.io/",
+      "domain": "hoppscotch.io",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Enables CORS-free local and private API testing directly from the Hoppscotch web client.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-json-formatter",
+      "name": "JSON Formatter",
+      "url": "https://github.com/callumlocke/json-formatter",
+      "domain": "github.com",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome",
+        "Edge"
+      ],
+      "description": "Open-source JSON formatter with syntax highlighting, collapsible trees, and raw/parsed toggles.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-octolinker",
+      "name": "OctoLinker",
+      "url": "https://github.com/OctoLinker/OctoLinker",
+      "domain": "github.com",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Turns import statements and dependency manifests on GitHub into clickable navigation links.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-pesticide",
+      "name": "Pesticide",
+      "url": "https://pesticide.io/",
+      "domain": "pesticide.io",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Outlines every DOM element on a page to make CSS layout and box-model debugging effortless.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-redux-devtools",
+      "name": "Redux DevTools",
+      "url": "https://github.com/reduxjs/redux-devtools",
+      "domain": "github.com",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Time-travel debugging, action inspection, and state diffing for Redux and Zustand stores.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-sourcegraph",
+      "name": "Sourcegraph",
+      "url": "https://sourcegraph.com/",
+      "domain": "sourcegraph.com",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Adds IDE-style go-to-definition, find-references, and code intelligence directly on GitHub.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-svelte-devtools",
+      "name": "Svelte DevTools",
+      "url": "https://github.com/sveltejs/svelte-devtools",
+      "domain": "github.com",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Inspects Svelte component trees, state, and props inside browser DevTools.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-tampermonkey",
+      "name": "Tampermonkey",
+      "url": "https://www.tampermonkey.net/",
+      "domain": "tampermonkey.net",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Safari"
+      ],
+      "description": "Popular userscript manager for running custom JavaScript automations on any website.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-user-agent-switcher-and-manager",
+      "name": "User-Agent Switcher and Manager",
+      "url": "https://add0n.com/useragent-switcher.html",
+      "domain": "add0n.com",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Spoofs browser User-Agent strings to test mobile, bot, and cross-browser rendering.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-violentmonkey",
+      "name": "Violentmonkey",
+      "url": "https://violentmonkey.github.io/",
+      "domain": "violentmonkey.github.io",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Open-source userscript manager supporting GreasyFork and custom automation scripts.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-vue-js-devtools",
+      "name": "Vue.js devtools",
+      "url": "https://devtools.vuejs.org/",
+      "domain": "devtools.vuejs.org",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Official DevTools extension for inspecting Vue components, Pinia/Vuex stores, and routing.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-web-vitals",
+      "name": "Web Vitals",
+      "url": "https://github.com/GoogleChrome/web-vitals-extension",
+      "domain": "github.com",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Measures Core Web Vitals (LCP, INP, CLS) in real time as you browse any page.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-gitako",
+      "name": "Gitako",
+      "url": "https://github.com/EnixCoda/Gitako",
+      "domain": "github.com",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Open-source file tree sidebar for GitHub with instant fuzzy file search and keyboard navigation.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-github-dev",
+      "name": "GitHub.dev",
+      "url": "https://github.dev/",
+      "domain": "github.dev",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Web"
+      ],
+      "description": "Press `.` on any GitHub repository to open a full browser-based VS Code editor instantly.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-instant-data-scraper",
+      "name": "Instant Data Scraper",
+      "url": "https://webrobots.io/instant-data-scraper/",
+      "domain": "webrobots.io",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Zero-config heuristic web scraper that extracts lists and tables with pagination to CSV/XLSX.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "developer-tools-web-scraper",
+      "name": "Web Scraper",
+      "url": "https://webscraper.io/",
+      "domain": "webscraper.io",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "categoryIcon": "👨‍💻",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Point-and-click sitemap builder for unlimited local multi-page data extraction (free local extension).",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "learning-coding-ankiweb",
+      "name": "AnkiWeb",
+      "url": "https://ankiweb.net/",
+      "domain": "ankiweb.net",
+      "category": "Learning & Coding",
+      "categorySlug": "learning-coding",
+      "categoryIcon": "🎓",
+      "platforms": [
+        "Web"
+      ],
+      "description": "Free spaced-repetition flashcard sync and browser study interface for long-term memorization.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "learning-coding-devhints",
+      "name": "DevHints",
+      "url": "https://devhints.io/",
+      "domain": "devhints.io",
+      "category": "Learning & Coding",
+      "categorySlug": "learning-coding",
+      "categoryIcon": "🎓",
+      "platforms": [
+        "Web"
+      ],
+      "description": "Clean, searchable collection of concise cheat sheets for Bash, Git, React, Vim, CSS Grid, and more.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "learning-coding-exercism",
+      "name": "Exercism",
+      "url": "https://exercism.org/",
+      "domain": "exercism.org",
+      "category": "Learning & Coding",
+      "categorySlug": "learning-coding",
+      "categoryIcon": "🎓",
+      "platforms": [
+        "Web"
+      ],
+      "description": "100% free, open-source coding practice platform with 70+ programming languages and human mentoring.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "learning-coding-language-reactor",
+      "name": "Language Reactor",
+      "url": "https://www.languagereactor.com/",
+      "domain": "languagereactor.com",
+      "category": "Learning & Coding",
+      "categorySlug": "learning-coding",
+      "categoryIcon": "🎓",
+      "platforms": [
+        "Chrome",
+        "Edge"
+      ],
+      "description": "Adds dual-language subtitles, pop-up dictionaries, and phrase saving to YouTube and Netflix (free tier).",
+      "isOpenSource": false,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "learning-coding-leetcode-enhancer",
+      "name": "LeetCode Enhancer",
+      "url": "https://github.com/nisarg0/leetcode-enhancer",
+      "domain": "github.com",
+      "category": "Learning & Coding",
+      "categorySlug": "learning-coding",
+      "categoryIcon": "🎓",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Open-source UI declutterer for LeetCode that hides locked problems, difficulty badges, and distractions.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "learning-coding-leethub-v2",
+      "name": "LeetHub v2",
+      "url": "https://github.com/arunbhardwaj/LeetHub-2.0",
+      "domain": "github.com",
+      "category": "Learning & Coding",
+      "categorySlug": "learning-coding",
+      "categoryIcon": "🎓",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Automatically syncs your accepted LeetCode and GeeksforGeeks solutions to a GitHub repository.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "learning-coding-overapi",
+      "name": "OverAPI",
+      "url": "https://overapi.com/",
+      "domain": "overapi.com",
+      "category": "Learning & Coding",
+      "categorySlug": "learning-coding",
+      "categoryIcon": "🎓",
+      "platforms": [
+        "Web"
+      ],
+      "description": "Classic single-page cheat sheet directory covering Python, JavaScript, Linux, SQL, Regex, and Git.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "learning-coding-quickref-me",
+      "name": "QuickRef.me",
+      "url": "https://quickref.me/",
+      "domain": "quickref.me",
+      "category": "Learning & Coding",
+      "categorySlug": "learning-coding",
+      "categoryIcon": "🎓",
+      "platforms": [
+        "Web"
+      ],
+      "description": "Open-source developer quick-reference cheat sheets with keyboard shortcuts, syntax examples, and CLI flags.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "learning-coding-roadmap-sh",
+      "name": "Roadmap.sh",
+      "url": "https://roadmap.sh/",
+      "domain": "roadmap.sh",
+      "category": "Learning & Coding",
+      "categorySlug": "learning-coding",
+      "categoryIcon": "🎓",
+      "platforms": [
+        "Web"
+      ],
+      "description": "Community-driven interactive learning roadmaps and guides for frontend, backend, DevOps, AI, and security.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "learning-coding-web-highlights",
+      "name": "Web Highlights",
+      "url": "https://web-highlights.com/",
+      "domain": "web-highlights.com",
+      "category": "Learning & Coding",
+      "categorySlug": "learning-coding",
+      "categoryIcon": "🎓",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Highlight webpages and PDFs and convert key takeaways into spaced-repetition flashcards (free tier).",
+      "isOpenSource": false,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "misc-video-speed-controller",
+      "name": "Video Speed Controller",
+      "url": "https://chromewebstore.google.com/detail/video-speed-controller",
+      "domain": "chromewebstore.google.com",
+      "category": "Misc",
+      "categorySlug": "misc",
+      "categoryIcon": "🗂️",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Adds keyboard shortcuts to speed up/slow down any HTML5 video, including 2x+ on Netflix/YouTube.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "misc-weava-highlighter",
+      "name": "Weava Highlighter",
+      "url": "https://www.weavatools.com/",
+      "domain": "weavatools.com",
+      "category": "Misc",
+      "categorySlug": "misc",
+      "categoryIcon": "🗂️",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Highlight and annotate PDFs and webpages, organized into folders for research.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "misc-google-translate",
+      "name": "Google Translate",
+      "url": "https://chromewebstore.google.com/detail/google-translate",
+      "domain": "chromewebstore.google.com",
+      "category": "Misc",
+      "categorySlug": "misc",
+      "categoryIcon": "🗂️",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Instantly translate selected text or entire pages into 100+ languages.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "misc-print-friendly-pdf",
+      "name": "Print Friendly & PDF",
+      "url": "https://www.printfriendly.com/",
+      "domain": "printfriendly.com",
+      "category": "Misc",
+      "categorySlug": "misc",
+      "categoryIcon": "🗂️",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Strips ads/clutter from a page and exports a clean, printable PDF version.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "misc-tabcloud",
+      "name": "TabCloud",
+      "url": "https://chromewebstore.google.com/detail/tabcloud",
+      "domain": "chromewebstore.google.com",
+      "category": "Misc",
+      "categorySlug": "misc",
+      "categoryIcon": "🗂️",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Save and sync entire browser sessions across computers using local/cloud storage.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "misc-wayback-machine",
+      "name": "Wayback Machine",
+      "url": "https://web.archive.org/",
+      "domain": "web.archive.org",
+      "category": "Misc",
+      "categorySlug": "misc",
+      "categoryIcon": "🗂️",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Instantly check archived versions of any webpage via the Internet Archive.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "misc-downloader-for-instagram",
+      "name": "Downloader for Instagram",
+      "url": "https://chromewebstore.google.com/detail/downloader-for-instagram",
+      "domain": "chromewebstore.google.com",
+      "category": "Misc",
+      "categorySlug": "misc",
+      "categoryIcon": "🗂️",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Download public Instagram photos and videos directly from your browser.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "misc-speed-dial-2",
+      "name": "Speed Dial 2",
+      "url": "https://speeddial2.com/",
+      "domain": "speeddial2.com",
+      "category": "Misc",
+      "categorySlug": "misc",
+      "categoryIcon": "🗂️",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Customizable visual bookmarks/new-tab dashboard for your most-used sites.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "misc-archive-today",
+      "name": "Archive.today",
+      "url": "https://archive.today/",
+      "domain": "archive.today",
+      "category": "Misc",
+      "categorySlug": "misc",
+      "categoryIcon": "🗂️",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Web"
+      ],
+      "description": "Creates permanent, tamper-proof snapshots of webpages—even if the original goes offline.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "misc-chrono-download-manager",
+      "name": "Chrono Download Manager",
+      "url": "https://www.chronodownloader.com/",
+      "domain": "chronodownloader.com",
+      "category": "Misc",
+      "categorySlug": "misc",
+      "categoryIcon": "🗂️",
+      "platforms": [
+        "Chrome",
+        "Edge"
+      ],
+      "description": "Full-featured download manager with batch image/video sniffing and rule-based file sorting.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "misc-downthemall",
+      "name": "DownThemAll!",
+      "url": "https://www.downthemall.net/",
+      "domain": "downthemall.net",
+      "category": "Misc",
+      "categorySlug": "misc",
+      "categoryIcon": "🗂️",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Open-source mass downloader that grabs all links, images, or media on a page with regex filters.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "misc-earth-view-from-google-earth",
+      "name": "Earth View from Google Earth",
+      "url": "https://earthview.withgoogle.com/",
+      "domain": "earthview.withgoogle.com",
+      "category": "Misc",
+      "categorySlug": "misc",
+      "categoryIcon": "🗂️",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Displays stunning satellite landscapes from Google Earth on every new browser tab.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "misc-feedbro",
+      "name": "Feedbro",
+      "url": "https://nodetics.com/feedbro/",
+      "domain": "nodetics.com",
+      "category": "Misc",
+      "categorySlug": "misc",
+      "categoryIcon": "🗂️",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Built-in local RSS, Atom, and RDF feed reader that works right in your browser without cloud accounts.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "misc-rsshub-radar",
+      "name": "RSSHub Radar",
+      "url": "https://github.com/DIYgod/RSSHub-Radar",
+      "domain": "github.com",
+      "category": "Misc",
+      "categorySlug": "misc",
+      "categoryIcon": "🗂️",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Automatically discovers RSS feeds and generates RSSHub routes for sites that lack native feeds.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "misc-shazam",
+      "name": "Shazam",
+      "url": "https://www.shazam.com/apps",
+      "domain": "shazam.com",
+      "category": "Misc",
+      "categorySlug": "misc",
+      "categoryIcon": "🗂️",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Identifies any song playing in a browser tab—from YouTube, Twitch, or embedded players—in seconds.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "misc-speedtest-by-ookla",
+      "name": "Speedtest by Ookla",
+      "url": "https://www.speedtest.net/apps/chrome",
+      "domain": "speedtest.net",
+      "category": "Misc",
+      "categorySlug": "misc",
+      "categoryIcon": "🗂️",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Measures your real-time ping, download, and upload speeds directly from the browser toolbar.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "osint-networking-exify-exif-viewer",
+      "name": "Exify (EXIF Viewer)",
+      "url": "https://exifviewer.pro/",
+      "domain": "exifviewer.pro",
+      "category": "OSINT & Networking",
+      "categorySlug": "osint-networking",
+      "categoryIcon": "🕵️",
+      "platforms": [
+        "Chrome",
+        "Edge"
+      ],
+      "description": "Extracts embedded camera, timestamp, and GPS EXIF metadata from web images with a hover or right-click.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "osint-networking-foxyproxy",
+      "name": "FoxyProxy",
+      "url": "https://getfoxyproxy.org/",
+      "domain": "getfoxyproxy.org",
+      "category": "OSINT & Networking",
+      "categorySlug": "osint-networking",
+      "categoryIcon": "🕵️",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Open-source proxy switcher that routes browser traffic through SOCKS5, Tor, or Burp Suite by URL pattern.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "osint-networking-ipvfoo",
+      "name": "IPvFoo",
+      "url": "https://github.com/pmarks-net/ipvfoo",
+      "domain": "github.com",
+      "category": "OSINT & Networking",
+      "categorySlug": "osint-networking",
+      "categoryIcon": "🕵️",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Displays the exact IPv4/IPv6 address and protocol of every host contacted while loading a page.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "osint-networking-mitaka",
+      "name": "Mitaka",
+      "url": "https://github.com/ninoseki/mitaka",
+      "domain": "github.com",
+      "category": "OSINT & Networking",
+      "categorySlug": "osint-networking",
+      "categoryIcon": "🕵️",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Open-source OSINT extension to right-click any IP, domain, or hash and pivot to Shodan, Censys, or VirusTotal.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "osint-networking-netcraft-extension",
+      "name": "Netcraft Extension",
+      "url": "https://www.netcraft.com/apps/browser/",
+      "domain": "netcraft.com",
+      "category": "OSINT & Networking",
+      "categorySlug": "osint-networking",
+      "categoryIcon": "🕵️",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Opera"
+      ],
+      "description": "Blocks phishing and malicious sites while showing server OS, hosting provider, and site risk ratings.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "osint-networking-search-by-image",
+      "name": "Search by Image",
+      "url": "https://github.com/dessant/search-by-image",
+      "domain": "github.com",
+      "category": "OSINT & Networking",
+      "categorySlug": "osint-networking",
+      "categoryIcon": "🕵️",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Open-source reverse image search across Google, Bing, Yandex, TinEye, and Baidu from the context menu.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "osint-networking-shodan",
+      "name": "Shodan",
+      "url": "https://www.shodan.io/",
+      "domain": "shodan.io",
+      "category": "OSINT & Networking",
+      "categorySlug": "osint-networking",
+      "categoryIcon": "🕵️",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Official Shodan companion showing open ports, hostnames, and exposed services for the site you're visiting.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "osint-networking-sputnik",
+      "name": "Sputnik",
+      "url": "https://github.com/mfranzs/sputnik",
+      "domain": "github.com",
+      "category": "OSINT & Networking",
+      "categorySlug": "osint-networking",
+      "categoryIcon": "🕵️",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Lightweight open-source OSINT pivot tool for querying selected IPs, domains, hashes, and emails across threat feeds.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "osint-networking-vt4browsers-virustotal",
+      "name": "VT4Browsers (VirusTotal)",
+      "url": "https://docs.virustotal.com/docs/vt4browsers",
+      "domain": "docs.virustotal.com",
+      "category": "OSINT & Networking",
+      "categorySlug": "osint-networking",
+      "categoryIcon": "🕵️",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Official VirusTotal extension to scan URLs and downloaded files against 70+ security engines automatically.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "osint-networking-zeroomega-switchyomega-fork",
+      "name": "ZeroOmega (SwitchyOmega Fork)",
+      "url": "https://github.com/suziwen/ZeroOmega",
+      "domain": "github.com",
+      "category": "OSINT & Networking",
+      "categorySlug": "osint-networking",
+      "categoryIcon": "🕵️",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Actively maintained Manifest V3 fork of SwitchyOmega for managing and auto-switching multiple proxy profiles.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "privacy-security-bitwarden",
+      "name": "Bitwarden",
+      "url": "https://bitwarden.com/",
+      "domain": "bitwarden.com",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Brave",
+        "Safari"
+      ],
+      "description": "Open-source password manager with a genuinely free tier and no dark patterns.",
+      "isOpenSource": true,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "privacy-security-clearurls",
+      "name": "ClearURLs",
+      "url": "https://github.com/ClearURLs/Addon",
+      "domain": "github.com",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Strips tracking parameters (utm_, fbclid, etc.) from URLs automatically.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "privacy-security-decentraleyes",
+      "name": "Decentraleyes",
+      "url": "https://decentraleyes.org/",
+      "domain": "decentraleyes.org",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Serves common CDN-hosted libraries locally to stop third-party tracking requests.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "privacy-security-privacy-badger",
+      "name": "Privacy Badger",
+      "url": "https://privacybadger.org/",
+      "domain": "privacybadger.org",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "EFF's tracker blocker that learns which trackers to block based on behavior, not lists.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "privacy-security-ublock-origin",
+      "name": "uBlock Origin",
+      "url": "https://ublockorigin.com/",
+      "domain": "ublockorigin.com",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Brave"
+      ],
+      "description": "Efficient wide-spectrum ad and content blocker. Fully open source, no \"acceptable ads\" program.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "privacy-security-avast-online-security-privacy",
+      "name": "Avast Online Security & Privacy",
+      "url": "https://www.avast.com/online-security-privacy",
+      "domain": "avast.com",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Site safety ratings, tracker blocking, and phishing protection while you browse.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "privacy-security-cookie-autodelete",
+      "name": "Cookie AutoDelete",
+      "url": "https://github.com/Cookie-AutoDelete/Cookie-AutoDelete",
+      "domain": "github.com",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Automatically deletes cookies from closed tabs unless the domain is whitelisted.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "privacy-security-duckduckgo-privacy-essentials",
+      "name": "DuckDuckGo Privacy Essentials",
+      "url": "https://duckduckgo.com/app",
+      "domain": "duckduckgo.com",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Safari"
+      ],
+      "description": "Tracker blocking, forced encryption, and a privacy grade rating for every site.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "privacy-security-firefox-multi-account-containers",
+      "name": "Firefox Multi-Account Containers",
+      "url": "https://addons.mozilla.org/firefox/addon/multi-account-containers/",
+      "domain": "addons.mozilla.org",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Firefox"
+      ],
+      "description": "Isolates cookies/logins into separate colored tab containers (work, personal, shopping).",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "privacy-security-ghostery",
+      "name": "Ghostery",
+      "url": "https://www.ghostery.com/",
+      "domain": "ghostery.com",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Blocks ads and trackers while showing exactly who's tracking you on each site.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "privacy-security-keepassxc-browser",
+      "name": "KeePassXC-Browser",
+      "url": "https://keepassxc.org/docs/keepassxc-browser-migration",
+      "domain": "keepassxc.org",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Connects your local KeePassXC password vault to autofill logins in-browser, fully offline-first.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "privacy-security-malwarebytes-browser-guard",
+      "name": "Malwarebytes Browser Guard",
+      "url": "https://www.malwarebytes.com/browserguard",
+      "domain": "malwarebytes.com",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Blocks malware-hosting sites, scareware pop-ups, and tech-support scam pages.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "privacy-security-noscript",
+      "name": "NoScript",
+      "url": "https://noscript.net/",
+      "domain": "noscript.net",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Whitelists which sites can run JavaScript/Flash, drastically reducing attack surface.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "privacy-security-protonvpn",
+      "name": "ProtonVPN",
+      "url": "https://protonvpn.com/",
+      "domain": "protonvpn.com",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Free-tier VPN extension from the makers of Proton Mail, no logs, unlimited data.",
+      "isOpenSource": false,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "privacy-security-umatrix",
+      "name": "uMatrix",
+      "url": "https://github.com/gorhill/uMatrix",
+      "domain": "github.com",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Firefox"
+      ],
+      "description": "Advanced matrix-based blocker for scripts, frames, and requests per domain (power users).",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "privacy-security-windscribe",
+      "name": "Windscribe",
+      "url": "https://windscribe.com/",
+      "domain": "windscribe.com",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Free VPN + ad/tracker blocker extension with a generous monthly data allowance.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "privacy-security-bitwarden-send",
+      "name": "Bitwarden Send",
+      "url": "https://bitwarden.com/products/send/",
+      "domain": "bitwarden.com",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Securely share sensitive text/files with end-to-end encryption and expiry timers.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "privacy-security-https-everywhere-successor-smart-https",
+      "name": "HTTPS Everywhere Successor: Smart HTTPS",
+      "url": "https://github.com/AlanQuatermain/smart-https",
+      "domain": "github.com",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Firefox"
+      ],
+      "description": "Forces sites to load over HTTPS whenever possible, reducing man-in-the-middle risk.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "privacy-security-ublock-origin-lite",
+      "name": "uBlock Origin Lite",
+      "url": "https://chromewebstore.google.com/detail/ublock-origin-lite",
+      "domain": "chromewebstore.google.com",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Manifest V3-compliant lightweight ad/tracker blocker built for the new Chrome extension standard.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "privacy-security-adguard-adblocker",
+      "name": "AdGuard AdBlocker",
+      "url": "https://adguard.com/en/adguard-browser-extension/overview.html",
+      "domain": "adguard.com",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Safari"
+      ],
+      "description": "Open-source ad, tracker, and annoyance blocker with custom filter list support.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "privacy-security-canvasblocker",
+      "name": "CanvasBlocker",
+      "url": "https://addons.mozilla.org/firefox/addon/canvasblocker/",
+      "domain": "addons.mozilla.org",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Firefox"
+      ],
+      "description": "Prevents websites from using HTML5 Canvas, Audio, and WebGL APIs to fingerprint your browser.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "privacy-security-chameleon",
+      "name": "Chameleon",
+      "url": "https://sereneblue.github.io/chameleon/",
+      "domain": "sereneblue.github.io",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Firefox"
+      ],
+      "description": "Spoofs your browser profile, headers, screen size, and timezone to resist fingerprinting.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "privacy-security-consent-o-matic",
+      "name": "Consent-O-Matic",
+      "url": "https://consentomatic.au.dk/",
+      "domain": "consentomatic.au.dk",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Safari"
+      ],
+      "description": "Automatically answers GDPR cookie consent pop-ups with the most privacy-preserving options.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "privacy-security-disconnect",
+      "name": "Disconnect",
+      "url": "https://disconnect.me/",
+      "domain": "disconnect.me",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Safari"
+      ],
+      "description": "Visualizes and blocks invisible third-party tracking requests to speed up page loads.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "privacy-security-facebook-container",
+      "name": "Facebook Container",
+      "url": "https://addons.mozilla.org/firefox/addon/facebook-container/",
+      "domain": "addons.mozilla.org",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Firefox"
+      ],
+      "description": "Isolates Facebook and Meta-owned domains into a separate container to stop cross-site tracking.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "privacy-security-i-still-don-t-care-about-cookies",
+      "name": "I still don't care about cookies",
+      "url": "https://github.com/OhMyGuus/I-Still-Dont-Care-About-Cookies",
+      "domain": "github.com",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Open-source, community-maintained fork that hides annoying cookie consent banners automatically.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "privacy-security-libredirect",
+      "name": "LibRedirect",
+      "url": "https://libredirect.github.io/",
+      "domain": "libredirect.github.io",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Automatically redirects YouTube, Twitter, Reddit, and other sites to privacy-friendly frontends.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "privacy-security-localcdn",
+      "name": "LocalCDN",
+      "url": "https://www.localcdn.org/",
+      "domain": "localcdn.org",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Emulates common CDN frameworks locally to block third-party CDN tracking without breaking sites.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "privacy-security-port-authority",
+      "name": "Port Authority",
+      "url": "https://github.com/ACK-J/Port_Authority",
+      "domain": "github.com",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Firefox"
+      ],
+      "description": "Blocks websites from running covert localhost port scans against your machine.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "privacy-security-privacy-redirect",
+      "name": "Privacy Redirect",
+      "url": "https://github.com/SimonBrazell/privacy-redirect",
+      "domain": "github.com",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Redirects popular platforms to open-source, privacy-respecting alternatives like Invidious and Nitter.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "privacy-security-proton-pass",
+      "name": "Proton Pass",
+      "url": "https://proton.me/pass",
+      "domain": "proton.me",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Brave",
+        "Safari"
+      ],
+      "description": "Open-source, end-to-end encrypted password manager with built-in email aliases on the free tier.",
+      "isOpenSource": true,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "privacy-security-redirector",
+      "name": "Redirector",
+      "url": "https://einaregilsson.com/redirector/",
+      "domain": "einaregilsson.com",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Create custom regex or wildcard rules to automatically redirect URLs as you browse.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "privacy-security-simplelogin",
+      "name": "SimpleLogin",
+      "url": "https://simplelogin.io/",
+      "domain": "simplelogin.io",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Safari"
+      ],
+      "description": "Generate disposable email aliases on the fly to protect your real inbox from spam and leaks.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "privacy-security-skip-redirect",
+      "name": "Skip Redirect",
+      "url": "https://github.com/sblask/webextension-skip-redirect",
+      "domain": "github.com",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Extracts the final destination from intermediary tracking/redirect URLs and skips the middleman.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "privacy-security-snowflake",
+      "name": "Snowflake",
+      "url": "https://snowflake.torproject.org/",
+      "domain": "snowflake.torproject.org",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Turns your browser into a lightweight Tor proxy to help users in censored regions access the open web.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "privacy-security-temporary-containers",
+      "name": "Temporary Containers",
+      "url": "https://addons.mozilla.org/firefox/addon/temporary-containers/",
+      "domain": "addons.mozilla.org",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Firefox"
+      ],
+      "description": "Opens tabs in disposable isolated containers that wipe their cookies and storage when closed.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "privacy-security-terms-of-service-didn-t-read",
+      "name": "Terms of Service; Didn't Read",
+      "url": "https://tosdr.org/",
+      "domain": "tosdr.org",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Safari"
+      ],
+      "description": "Grades websites from A to E by summarizing their terms of service and privacy policies.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "privacy-security-unshorten-link",
+      "name": "Unshorten.link",
+      "url": "https://unshorten.link/",
+      "domain": "unshorten.link",
+      "category": "Privacy & Security",
+      "categorySlug": "privacy-security",
+      "categoryIcon": "🔒",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Expands shortened URLs and strips tracking parameters before you visit the target page.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-momentum",
+      "name": "Momentum",
+      "url": "https://momentumdash.com/",
+      "domain": "momentumdash.com",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Replaces new tab with a personal dashboard — focus, weather, to-dos, and a daily photo.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-onetab",
+      "name": "OneTab",
+      "url": "https://www.one-tab.com/",
+      "domain": "one-tab.com",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Converts all open tabs into a single list, saving massive amounts of memory instantly.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-save-to-pocket",
+      "name": "Save to Pocket",
+      "url": "https://getpocket.com/",
+      "domain": "getpocket.com",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Safari"
+      ],
+      "description": "One-click save of articles and pages to read later, across all your devices.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-todoist",
+      "name": "Todoist",
+      "url": "https://todoist.com/",
+      "domain": "todoist.com",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Quick-add tasks from any webpage straight into your Todoist inbox.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-toby",
+      "name": "Toby",
+      "url": "https://www.gettoby.com/",
+      "domain": "gettoby.com",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Visual tab manager for organizing dozens of tabs into collections.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-checker-plus-for-gmail",
+      "name": "Checker Plus for Gmail",
+      "url": "https://chromewebstore.google.com/detail/checker-plus-for-gmail",
+      "domain": "chromewebstore.google.com",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Read, listen to, and manage Gmail without opening a tab; desktop notifications included.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-forest",
+      "name": "Forest",
+      "url": "https://www.forestapp.cc/",
+      "domain": "forestapp.cc",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Blocks distracting sites while you \"grow a tree\" — gamified focus timer.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-google-keep-chrome-extension",
+      "name": "Google Keep Chrome Extension",
+      "url": "https://chromewebstore.google.com/detail/google-keep-chrome-extension",
+      "domain": "chromewebstore.google.com",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Save notes, images, and page snippets straight to Google Keep from any page.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-loom",
+      "name": "Loom",
+      "url": "https://www.loom.com/",
+      "domain": "loom.com",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome",
+        "Edge"
+      ],
+      "description": "Record and share quick screen/voice videos with a shareable link, free tier included.",
+      "isOpenSource": false,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "productivity-marinara-pomodoro-assistant",
+      "name": "Marinara: Pomodoro Assistant",
+      "url": "https://chromewebstore.google.com/detail/marinara-pomodoro-assist",
+      "domain": "chromewebstore.google.com",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Simple, open-source Pomodoro timer with desktop notifications.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-nimbus-screenshot-screen-video-recorder",
+      "name": "Nimbus Screenshot & Screen Video Recorder",
+      "url": "https://nimbusweb.me/screenshot.php",
+      "domain": "nimbusweb.me",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Capture, annotate, and share full-page screenshots or screen recordings.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-session-buddy",
+      "name": "Session Buddy",
+      "url": "https://sessionbuddy.com/",
+      "domain": "sessionbuddy.com",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Save and restore browser sessions/tab groups; great for recovering crashed windows.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-simple-tab-groups",
+      "name": "Simple Tab Groups",
+      "url": "https://chromewebstore.google.com/detail/simple-tab-groups",
+      "domain": "chromewebstore.google.com",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Organizes tabs into color-coded, collapsible groups you can save and reload.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-stayfocusd",
+      "name": "StayFocusd",
+      "url": "https://chromewebstore.google.com/detail/stayfocusd",
+      "domain": "chromewebstore.google.com",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Limits time spent on time-wasting sites with a daily allowance you set.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-tab-wrangler",
+      "name": "Tab Wrangler",
+      "url": "https://chromewebstore.google.com/detail/tab-wrangler",
+      "domain": "chromewebstore.google.com",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Auto-closes inactive tabs after a set time to keep your browser lightweight.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-workona",
+      "name": "Workona",
+      "url": "https://workona.com/",
+      "domain": "workona.com",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Workspace-based tab manager for organizing projects across many open tabs.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-checkvist",
+      "name": "Checkvist",
+      "url": "https://checkvist.com/",
+      "domain": "checkvist.com",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Outliner-style task manager with keyboard-first navigation for nested lists.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-grammarly-for-chrome",
+      "name": "Grammarly for Chrome",
+      "url": "https://chromewebstore.google.com/detail/grammarly",
+      "domain": "chromewebstore.google.com",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Real-time grammar and clarity checks across Gmail, docs, and social platforms.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-momentum-dash-pro-trial-alt-leechblock-ng",
+      "name": "Momentum Dash Pro Trial Alt: LeechBlock NG",
+      "url": "https://www.proginosko.com/leechblock/",
+      "domain": "proginosko.com",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Highly configurable site blocker with custom schedules and time limits per site.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-todoist-extension",
+      "name": "Todoist Extension",
+      "url": "https://todoist.com/integrations",
+      "domain": "todoist.com",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Capture tasks from anywhere on the web directly into Todoist projects.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-auto-tab-discard",
+      "name": "Auto Tab Discard",
+      "url": "https://webextension.org/listing/tab-discard.html",
+      "domain": "webextension.org",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Automatically suspends inactive tabs to free up RAM and battery without losing your place.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-bonjourr",
+      "name": "Bonjourr",
+      "url": "https://bonjourr.fr/",
+      "domain": "bonjourr.fr",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Safari"
+      ],
+      "description": "Minimalist, open-source startpage with weather, custom links, and Unsplash backgrounds.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-clockify-time-tracker",
+      "name": "Clockify Time Tracker",
+      "url": "https://clockify.me/chrome-time-tracking",
+      "domain": "clockify.me",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Free time-tracking extension that integrates directly with Trello, Asana, Jira, and GitHub.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-impulse-blocker",
+      "name": "Impulse Blocker",
+      "url": "https://impulseblocker.com/",
+      "domain": "impulseblocker.com",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Firefox"
+      ],
+      "description": "Lightweight distraction blocker to keep you off time-wasting domains during work hours.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-joplin-web-clipper",
+      "name": "Joplin Web Clipper",
+      "url": "https://joplinapp.org/clipper/",
+      "domain": "joplinapp.org",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Open-source web clipper that saves articles and screenshots as Markdown into Joplin.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-notion-web-clipper",
+      "name": "Notion Web Clipper",
+      "url": "https://www.notion.so/web-clipper",
+      "domain": "notion.so",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Safari"
+      ],
+      "description": "Save any webpage, article, or research link directly into your Notion workspace.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-obsidian-web-clipper",
+      "name": "Obsidian Web Clipper",
+      "url": "https://obsidian.md/clipper",
+      "domain": "obsidian.md",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Safari"
+      ],
+      "description": "Official open-source clipper that turns web pages into clean Markdown notes in Obsidian.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-raindrop-io",
+      "name": "Raindrop.io",
+      "url": "https://raindrop.io/",
+      "domain": "raindrop.io",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Safari"
+      ],
+      "description": "All-in-one visual bookmark manager with tags, collections, and full-text search (free tier).",
+      "isOpenSource": false,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "productivity-scribe",
+      "name": "Scribe",
+      "url": "https://scribehow.com/",
+      "domain": "scribehow.com",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome",
+        "Edge"
+      ],
+      "description": "Automatically turns your browser clicks into step-by-step visual how-to guides (free tier).",
+      "isOpenSource": false,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "productivity-sidebery",
+      "name": "Sidebery",
+      "url": "https://github.com/mbnuqw/sidebery",
+      "domain": "github.com",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Firefox"
+      ],
+      "description": "Powerful vertical tab tree, panel manager, and bookmark sidebar for Firefox power users.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-singlefile",
+      "name": "SingleFile",
+      "url": "https://github.com/gildas-lormeau/SingleFile",
+      "domain": "github.com",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Safari"
+      ],
+      "description": "Saves an entire webpage—including CSS, images, and fonts—into a single self-contained HTML file.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-surfingkeys",
+      "name": "Surfingkeys",
+      "url": "https://github.com/brookhong/Surfingkeys",
+      "domain": "github.com",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Vim-style keyboard navigation, visual mode, and custom JS shortcuts for the entire browser.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-tab-session-manager",
+      "name": "Tab Session Manager",
+      "url": "https://tab-session-manager.sienori.com/",
+      "domain": "tab-session-manager.sienori.com",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Save, restore, and auto-backup browser windows and tabs locally or to cloud storage.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-tabliss",
+      "name": "Tabliss",
+      "url": "https://tabliss.io/",
+      "domain": "tabliss.io",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Customizable, ad-free new tab page with widgets, quotes, weather, and dynamic backgrounds.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-text-blaze",
+      "name": "Text Blaze",
+      "url": "https://blaze.today/",
+      "domain": "blaze.today",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Smart text-expansion snippets and templates to eliminate repetitive typing (free tier).",
+      "isOpenSource": false,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "productivity-toggl-track",
+      "name": "Toggl Track",
+      "url": "https://toggl.com/track/toggl-button-extension/",
+      "domain": "toggl.com",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Adds a Pomodoro and time-tracking button inside 100+ web tools like Notion, GitHub, and Linear.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-tree-style-tab",
+      "name": "Tree Style Tab",
+      "url": "https://piro.sakura.ne.jp/xul/_treestyletab.html.en",
+      "domain": "piro.sakura.ne.jp",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Firefox"
+      ],
+      "description": "Organizes open tabs into collapsible hierarchical trees in a vertical sidebar.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-tridactyl",
+      "name": "Tridactyl",
+      "url": "https://github.com/tridactyl/tridactyl",
+      "domain": "github.com",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Firefox"
+      ],
+      "description": "Replaces Firefox's default navigation with full Vim-inspired keybindings and command mode.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-vimium",
+      "name": "Vimium",
+      "url": "https://vimium.github.io/",
+      "domain": "vimium.github.io",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "The Hacker's Browser — navigate, scroll, and click any link using only your keyboard.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-wallabag",
+      "name": "Wallabag",
+      "url": "https://wallabag.org/",
+      "domain": "wallabag.org",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Open-source, self-hostable read-it-later app that extracts clean article text for offline reading.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-copyfish",
+      "name": "Copyfish",
+      "url": "https://ocr.space/copyfish",
+      "domain": "ocr.space",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Free OCR extension that extracts and translates text from images, PDFs, and videos via drag-selection.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "productivity-table-capture",
+      "name": "Table Capture",
+      "url": "https://www.georgemike.com/tables/docs/",
+      "domain": "georgemike.com",
+      "category": "Productivity",
+      "categorySlug": "productivity",
+      "categoryIcon": "🧩",
+      "platforms": [
+        "Chrome",
+        "Edge"
+      ],
+      "description": "Detects HTML tables on any webpage and copies them cleanly to Google Sheets or Excel (free tier).",
+      "isOpenSource": false,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "seo-marketing-keywords-everywhere",
+      "name": "Keywords Everywhere",
+      "url": "https://keywordseverywhere.com/",
+      "domain": "keywordseverywhere.com",
+      "category": "SEO & Marketing",
+      "categorySlug": "seo-marketing",
+      "categoryIcon": "📈",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Shows search volume and related keywords on Google search results (freemium — some credits free).",
+      "isOpenSource": false,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "seo-marketing-mozbar",
+      "name": "MozBar",
+      "url": "https://moz.com/products/mozbar",
+      "domain": "moz.com",
+      "category": "SEO & Marketing",
+      "categorySlug": "seo-marketing",
+      "categoryIcon": "📈",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Shows Domain Authority and on-page SEO metrics for any site you visit.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "seo-marketing-seoquake",
+      "name": "SEOquake",
+      "url": "https://www.seoquake.com/",
+      "domain": "seoquake.com",
+      "category": "SEO & Marketing",
+      "categorySlug": "seo-marketing",
+      "categoryIcon": "📈",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Opera"
+      ],
+      "description": "Full on-page SEO audit and SERP overlay, completely free and open source.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "seo-marketing-check-my-links",
+      "name": "Check My Links",
+      "url": "https://chromewebstore.google.com/detail/check-my-links",
+      "domain": "chromewebstore.google.com",
+      "category": "SEO & Marketing",
+      "categorySlug": "seo-marketing",
+      "categoryIcon": "📈",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Scans a page and highlights broken/dead links in one click.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "seo-marketing-detailed-seo-extension",
+      "name": "Detailed SEO Extension",
+      "url": "https://detailed.com/extension/",
+      "domain": "detailed.com",
+      "category": "SEO & Marketing",
+      "categorySlug": "seo-marketing",
+      "categoryIcon": "📈",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Instant on-page SEO summary: titles, headers, meta tags, and status codes.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "seo-marketing-meta-seo-inspector",
+      "name": "Meta SEO Inspector",
+      "url": "https://chromewebstore.google.com/detail/meta-seo-inspector",
+      "domain": "chromewebstore.google.com",
+      "category": "SEO & Marketing",
+      "categorySlug": "seo-marketing",
+      "categoryIcon": "📈",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Inspects meta tags, structured data, and Open Graph tags on any page.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "seo-marketing-redirect-path",
+      "name": "Redirect Path",
+      "url": "https://chromewebstore.google.com/detail/redirect-path",
+      "domain": "chromewebstore.google.com",
+      "category": "SEO & Marketing",
+      "categorySlug": "seo-marketing",
+      "categoryIcon": "📈",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Shows the full chain of HTTP redirects and status codes for any URL.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "seo-marketing-seo-minion",
+      "name": "SEO Minion",
+      "url": "https://seominion.com/",
+      "domain": "seominion.com",
+      "category": "SEO & Marketing",
+      "categorySlug": "seo-marketing",
+      "categoryIcon": "📈",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "On-page SEO analysis, broken link checking, and SERP preview in one extension.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "seo-marketing-similarweb",
+      "name": "SimilarWeb",
+      "url": "https://www.similarweb.com/",
+      "domain": "similarweb.com",
+      "category": "SEO & Marketing",
+      "categorySlug": "seo-marketing",
+      "categoryIcon": "📈",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Traffic estimates and audience insights for any website you visit.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "seo-marketing-nofollow",
+      "name": "NoFollow",
+      "url": "https://chromewebstore.google.com/detail/nofollow",
+      "domain": "chromewebstore.google.com",
+      "category": "SEO & Marketing",
+      "categorySlug": "seo-marketing",
+      "categoryIcon": "📈",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Highlights nofollow links on any page so you can spot link-building opportunities.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "seo-marketing-woorank",
+      "name": "Woorank",
+      "url": "https://www.woorank.com/",
+      "domain": "woorank.com",
+      "category": "SEO & Marketing",
+      "categorySlug": "seo-marketing",
+      "categoryIcon": "📈",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Quick-glance SEO health score with actionable recommendations for any site.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "seo-marketing-ahrefs-seo-toolbar",
+      "name": "Ahrefs SEO Toolbar",
+      "url": "https://ahrefs.com/toolbar",
+      "domain": "ahrefs.com",
+      "category": "SEO & Marketing",
+      "categorySlug": "seo-marketing",
+      "categoryIcon": "📈",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Free on-page SEO report, broken link checker, redirect tracer, and SERP country switcher.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "seo-marketing-glimpse",
+      "name": "Glimpse",
+      "url": "https://meetglimpse.com/",
+      "domain": "meetglimpse.com",
+      "category": "SEO & Marketing",
+      "categorySlug": "seo-marketing",
+      "categoryIcon": "📈",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Supercharges Google Trends with search volume data, long-tail keywords, and topic maps (free tier).",
+      "isOpenSource": false,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "seo-marketing-hreflang-tag-checker",
+      "name": "Hreflang Tag Checker",
+      "url": "https://www.aleydasolis.com/english/international-seo-tools/hreflang-tags-generator/",
+      "domain": "aleydasolis.com",
+      "category": "SEO & Marketing",
+      "categorySlug": "seo-marketing",
+      "categoryIcon": "📈",
+      "platforms": [
+        "Chrome",
+        "Web"
+      ],
+      "description": "Validates `hreflang` international SEO annotations and detects missing return tags.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "seo-marketing-link-redirect-trace",
+      "name": "Link Redirect Trace",
+      "url": "https://www.linkresearchtools.com/tools/link-redirect-trace-extension/",
+      "domain": "linkresearchtools.com",
+      "category": "SEO & Marketing",
+      "categorySlug": "seo-marketing",
+      "categoryIcon": "📈",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Traces full HTTP redirect chains (301, 302, meta refresh, JS) and checks `rel=canonical` headers.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "seo-marketing-ubersuggest",
+      "name": "Ubersuggest",
+      "url": "https://neilpatel.com/ubersuggest/",
+      "domain": "neilpatel.com",
+      "category": "SEO & Marketing",
+      "categorySlug": "seo-marketing",
+      "categoryIcon": "📈",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Displays keyword search volume, CPC, and domain traffic estimates right inside Google search (free tier).",
+      "isOpenSource": false,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "seo-marketing-view-rendered-source",
+      "name": "View Rendered Source",
+      "url": "https://chromewebstore.google.com/detail/view-rendered-source/ejgngohbdedoabanmclafpkoogegdpob",
+      "domain": "chromewebstore.google.com",
+      "category": "SEO & Marketing",
+      "categorySlug": "seo-marketing",
+      "categoryIcon": "📈",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Compares raw HTML against JavaScript-rendered DOM so you can spot client-side SEO issues.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "shopping-deals-camelizer",
+      "name": "Camelizer",
+      "url": "https://camelcamelcamel.com/",
+      "domain": "camelcamelcamel.com",
+      "category": "Shopping & Deals",
+      "categorySlug": "shopping-deals",
+      "categoryIcon": "🛍️",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Shows Amazon price history charts and sets price-drop alerts.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "shopping-deals-honey",
+      "name": "Honey",
+      "url": "https://www.joinhoney.com/",
+      "domain": "joinhoney.com",
+      "category": "Shopping & Deals",
+      "categorySlug": "shopping-deals",
+      "categoryIcon": "🛍️",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Safari"
+      ],
+      "description": "Auto-applies coupon codes at checkout on thousands of retail sites.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "shopping-deals-rakuten",
+      "name": "Rakuten",
+      "url": "https://www.rakuten.com/",
+      "domain": "rakuten.com",
+      "category": "Shopping & Deals",
+      "categorySlug": "shopping-deals",
+      "categoryIcon": "🛍️",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Cash-back on purchases at partner stores, paid out quarterly. (Uses referral-based cash-back model — flagged here for transparency, not an affiliate link.)",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "shopping-deals-capital-one-shopping",
+      "name": "Capital One Shopping",
+      "url": "https://capitaloneshopping.com/",
+      "domain": "capitaloneshopping.com",
+      "category": "Shopping & Deals",
+      "categorySlug": "shopping-deals",
+      "categoryIcon": "🛍️",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Auto-applies coupons and compares prices across retailers at checkout, no card required to use.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "shopping-deals-cently",
+      "name": "Cently",
+      "url": "https://cently.com/",
+      "domain": "cently.com",
+      "category": "Shopping & Deals",
+      "categorySlug": "shopping-deals",
+      "categoryIcon": "🛍️",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Auto-tests and applies the best available coupon code at checkout.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "shopping-deals-keepa",
+      "name": "Keepa",
+      "url": "https://keepa.com/",
+      "domain": "keepa.com",
+      "category": "Shopping & Deals",
+      "categorySlug": "shopping-deals",
+      "categoryIcon": "🛍️",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Detailed Amazon price history charts, drop alerts, and deal tracking.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "shopping-deals-priceblink",
+      "name": "PriceBlink",
+      "url": "https://www.priceblink.com/",
+      "domain": "priceblink.com",
+      "category": "Shopping & Deals",
+      "categorySlug": "shopping-deals",
+      "categoryIcon": "🛍️",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Compares prices across retailers automatically while you shop and hunts for coupons.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "shopping-deals-fetch-rewards",
+      "name": "Fetch Rewards",
+      "url": "https://fetch.com/",
+      "domain": "fetch.com",
+      "category": "Shopping & Deals",
+      "categorySlug": "shopping-deals",
+      "categoryIcon": "🛍️",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Snap receipts for points redeemable for gift cards; browser companion for deal alerts.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "shopping-deals-slickdeals",
+      "name": "Slickdeals",
+      "url": "https://slickdeals.net/",
+      "domain": "slickdeals.net",
+      "category": "Shopping & Deals",
+      "categorySlug": "shopping-deals",
+      "categoryIcon": "🛍️",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Community-curated deals and price-drop alerts pulled from thousands of retailers.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "shopping-deals-aliradar",
+      "name": "AliRadar",
+      "url": "https://aliradar.com/",
+      "domain": "aliradar.com",
+      "category": "Shopping & Deals",
+      "categorySlug": "shopping-deals",
+      "categoryIcon": "🛍️",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Tracks seller ratings and historical prices on AliExpress to help spot fake discounts.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "shopping-deals-coupert",
+      "name": "Coupert",
+      "url": "https://www.coupert.com/",
+      "domain": "coupert.com",
+      "category": "Shopping & Deals",
+      "categorySlug": "shopping-deals",
+      "categoryIcon": "🛍️",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Safari"
+      ],
+      "description": "Automatically tests coupon codes at checkout and compares prices across online stores.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "shopping-deals-cultivate",
+      "name": "Cultivate",
+      "url": "https://www.wecultivate.us/",
+      "domain": "wecultivate.us",
+      "category": "Shopping & Deals",
+      "categorySlug": "shopping-deals",
+      "categoryIcon": "🛍️",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Highlights ethical, sustainable, and local alternatives while you browse Amazon.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "shopping-deals-invisiblehand",
+      "name": "InvisibleHand",
+      "url": "https://www.getinvisiblehand.com/",
+      "domain": "getinvisiblehand.com",
+      "category": "Shopping & Deals",
+      "categorySlug": "shopping-deals",
+      "categoryIcon": "🛍️",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Safari"
+      ],
+      "description": "Quietly notifies you when a product or flight you're viewing is cheaper on another verified site.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "shopping-deals-karma",
+      "name": "Karma",
+      "url": "https://www.karmanow.com/",
+      "domain": "karmanow.com",
+      "category": "Shopping & Deals",
+      "categorySlug": "shopping-deals",
+      "categoryIcon": "🛍️",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Safari"
+      ],
+      "description": "Tracks wishlist items across retailers and alerts you on price drops and restocks.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "social-media-news-feed-eradicator",
+      "name": "News Feed Eradicator",
+      "url": "https://www.newsfeederadicator.com/",
+      "domain": "newsfeederadicator.com",
+      "category": "Social Media",
+      "categorySlug": "social-media",
+      "categoryIcon": "📱",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Replaces your social feeds with an inspirational quote to curb doomscrolling.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "social-media-unhook",
+      "name": "Unhook",
+      "url": "https://unhook.app/",
+      "domain": "unhook.app",
+      "category": "Social Media",
+      "categorySlug": "social-media",
+      "categoryIcon": "📱",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Removes YouTube's recommended feed, comments, and other distracting elements.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "social-media-socialfocus",
+      "name": "SocialFocus",
+      "url": "https://chromewebstore.google.com/detail/socialfocus",
+      "domain": "chromewebstore.google.com",
+      "category": "Social Media",
+      "categorySlug": "social-media",
+      "categoryIcon": "📱",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Blocks distracting parts of social sites while keeping core functionality (e.g. messaging).",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "social-media-nimbus-note-web-clipper",
+      "name": "Nimbus Note Web Clipper",
+      "url": "https://nimbusweb.me/",
+      "domain": "nimbusweb.me",
+      "category": "Social Media",
+      "categorySlug": "social-media",
+      "categoryIcon": "📱",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Clip posts, threads, and pages from social sites to organize and revisit later.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "social-media-social-blade",
+      "name": "Social Blade",
+      "url": "https://socialblade.com/",
+      "domain": "socialblade.com",
+      "category": "Social Media",
+      "categorySlug": "social-media",
+      "categoryIcon": "📱",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Shows real-time follower/subscriber stats and growth rank on YouTube, Twitch, and more.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "social-media-twitter-media-downloader",
+      "name": "Twitter Media Downloader",
+      "url": "https://chromewebstore.google.com/detail/twitter-media-downloader",
+      "domain": "chromewebstore.google.com",
+      "category": "Social Media",
+      "categorySlug": "social-media",
+      "categoryIcon": "📱",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Adds a download button to images, GIFs, and videos on X/Twitter.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "social-media-socialfocus-alt-unfollow-everything",
+      "name": "SocialFocus Alt: Unfollow Everything",
+      "url": "https://github.com/amika-sq/UnfollowEverything",
+      "domain": "github.com",
+      "category": "Social Media",
+      "categorySlug": "social-media",
+      "categoryIcon": "📱",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Open-source tool to mass-unfollow on social platforms in bulk.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "social-media-control-panel-for-twitter",
+      "name": "Control Panel for Twitter",
+      "url": "https://controlpanelfortwitter.com/",
+      "domain": "controlpanelfortwitter.com",
+      "category": "Social Media",
+      "categorySlug": "social-media",
+      "categoryIcon": "📱",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Safari"
+      ],
+      "description": "Open-source extension that removes algorithmic clutter, promotes chronological feeds, and hides \"For You\" tabs.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "social-media-df-tube-distraction-free-for-youtube",
+      "name": "DF Tube (Distraction Free for YouTube)",
+      "url": "https://github.com/elliotmatson/df-youtube",
+      "domain": "github.com",
+      "category": "Social Media",
+      "categorySlug": "social-media",
+      "categoryIcon": "📱",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Hides YouTube's home feed, related videos, and comments so you only watch what you came for.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "social-media-minimal-theme-for-twitter-x",
+      "name": "Minimal Theme for Twitter / X",
+      "url": "https://typefully.com/minimal-twitter",
+      "domain": "typefully.com",
+      "category": "Social Media",
+      "categorySlug": "social-media",
+      "categoryIcon": "📱",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Safari"
+      ],
+      "description": "Clean, distraction-free UI overhaul for X/Twitter with customizable timeline width and hidden trends.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "social-media-old-reddit-redirect",
+      "name": "Old Reddit Redirect",
+      "url": "https://github.com/tom-james-watson/old-reddit-redirect",
+      "domain": "github.com",
+      "category": "Social Media",
+      "categorySlug": "social-media",
+      "categoryIcon": "📱",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Automatically redirects Reddit links to the fast, classic `old.reddit.com` interface.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "social-media-reddit-enhancement-suite-res",
+      "name": "Reddit Enhancement Suite (RES)",
+      "url": "https://redditenhancementsuite.com/",
+      "domain": "redditenhancementsuite.com",
+      "category": "Social Media",
+      "categorySlug": "social-media",
+      "categoryIcon": "📱",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Open-source power-user suite adding keyboard navigation, taggers, and dark mode to classic Reddit.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "social-media-sink-it-for-reddit",
+      "name": "Sink It for Reddit",
+      "url": "https://gosinkit.com/",
+      "domain": "gosinkit.com",
+      "category": "Social Media",
+      "categorySlug": "social-media",
+      "categoryIcon": "📱",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Safari"
+      ],
+      "description": "Cleans up Reddit's mobile and desktop web UI, blocks nag banners, and filters unwanted feeds.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "video-audio-media-7tv",
+      "name": "7TV",
+      "url": "https://7tv.app/",
+      "domain": "7tv.app",
+      "category": "Video, Audio & Media",
+      "categorySlug": "video-audio-media",
+      "categoryIcon": "🎬",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Open-source extension adding animated custom emotes, chat enhancements, and zero-lag rendering to Twitch and Kick.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "video-audio-media-alternate-player-for-twitch-tv",
+      "name": "Alternate Player for Twitch.tv",
+      "url": "https://github.com/s4ragent/Alternate-Player-for-Twitch.tv",
+      "domain": "github.com",
+      "category": "Video, Audio & Media",
+      "categorySlug": "video-audio-media",
+      "categoryIcon": "🎬",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Lightweight, low-latency Twitch player with custom buffering, ad mitigation, and theatre-mode layout.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "video-audio-media-betterttv-bttv",
+      "name": "BetterTTV (BTTV)",
+      "url": "https://betterttv.com/",
+      "domain": "betterttv.com",
+      "category": "Video, Audio & Media",
+      "categorySlug": "video-audio-media",
+      "categoryIcon": "🎬",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Safari"
+      ],
+      "description": "Enhances Twitch and YouTube Live chat with custom emotes, keyword highlights, and split-chat styling.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "video-audio-media-dearrow",
+      "name": "DeArrow",
+      "url": "https://dearrow.ajay.app/",
+      "domain": "dearrow.ajay.app",
+      "category": "Video, Audio & Media",
+      "categorySlug": "video-audio-media",
+      "categoryIcon": "🎬",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Safari"
+      ],
+      "description": "Crowdsourced open-source extension that replaces clickbait YouTube titles and thumbnails with accurate ones.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "video-audio-media-enhancer-for-youtube",
+      "name": "Enhancer for YouTube",
+      "url": "https://www.mrfdev.com/enhancer-for-youtube",
+      "domain": "mrfdev.com",
+      "category": "Video, Audio & Media",
+      "categorySlug": "video-audio-media",
+      "categoryIcon": "🎬",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Adds custom playback speed, volume boost, cinema mode, mini-player, and keyboard shortcuts to YouTube.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "video-audio-media-frankerfacez",
+      "name": "FrankerFaceZ",
+      "url": "https://www.frankerfacez.com/",
+      "domain": "frankerfacez.com",
+      "category": "Video, Audio & Media",
+      "categorySlug": "video-audio-media",
+      "categoryIcon": "🎬",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Deeply customizable Twitch enhancement suite with custom emotes, chat moderation tools, and UI tweaks.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "video-audio-media-picture-in-picture-extension",
+      "name": "Picture-in-Picture Extension",
+      "url": "https://github.com/GoogleChromeLabs/picture-in-picture-chrome-extension",
+      "domain": "github.com",
+      "category": "Video, Audio & Media",
+      "categorySlug": "video-audio-media",
+      "categoryIcon": "🎬",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Google's official open-source extension to pop any HTML5 video into a floating always-on-top window.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "video-audio-media-pockettube",
+      "name": "PocketTube",
+      "url": "https://yousub.info/",
+      "domain": "yousub.info",
+      "category": "Video, Audio & Media",
+      "categorySlug": "video-audio-media",
+      "categoryIcon": "🎬",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Safari"
+      ],
+      "description": "Organizes your YouTube subscriptions into custom folders, collections, and filtered feeds (free tier).",
+      "isOpenSource": false,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "video-audio-media-return-youtube-dislike",
+      "name": "Return YouTube Dislike",
+      "url": "https://returnyoutubedislike.com/",
+      "domain": "returnyoutubedislike.com",
+      "category": "Video, Audio & Media",
+      "categorySlug": "video-audio-media",
+      "categoryIcon": "🎬",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Open-source extension that restores the dislike counter on YouTube videos using archived and community data.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "video-audio-media-sponsorblock-for-youtube",
+      "name": "SponsorBlock for YouTube",
+      "url": "https://sponsor.ajay.app/",
+      "domain": "sponsor.ajay.app",
+      "category": "Video, Audio & Media",
+      "categorySlug": "video-audio-media",
+      "categoryIcon": "🎬",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Safari"
+      ],
+      "description": "Open-source, crowdsourced extension that automatically skips sponsored segments, intros, and outros on YouTube.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "video-audio-media-transpose",
+      "name": "Transpose",
+      "url": "https://transpose.video/",
+      "domain": "transpose.video",
+      "category": "Video, Audio & Media",
+      "categorySlug": "video-audio-media",
+      "categoryIcon": "🎬",
+      "platforms": [
+        "Chrome",
+        "Edge"
+      ],
+      "description": "Pitch shifter, speed controller, and loop A-B tool for musicians practicing with YouTube or web audio.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "video-audio-media-video-downloadhelper",
+      "name": "Video DownloadHelper",
+      "url": "https://www.downloadhelper.net/",
+      "domain": "downloadhelper.net",
+      "category": "Video, Audio & Media",
+      "categorySlug": "video-audio-media",
+      "categoryIcon": "🎬",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Detects and downloads embedded HLS, DASH, and MP4 video streams from webpages.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "video-audio-media-volume-master",
+      "name": "Volume Master",
+      "url": "https://chromewebstore.google.com/detail/volume-master/jghecgabfgfdldnmbfkhmffcabddioke",
+      "domain": "chromewebstore.google.com",
+      "category": "Video, Audio & Media",
+      "categorySlug": "video-audio-media",
+      "categoryIcon": "🎬",
+      "platforms": [
+        "Chrome",
+        "Edge"
+      ],
+      "description": "Boosts audio volume up to 600% per individual browser tab with a simple slider.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "video-audio-media-youtube-nonstop",
+      "name": "YouTube NonStop",
+      "url": "https://github.com/lawfx/YoutubeNonStop",
+      "domain": "github.com",
+      "category": "Video, Audio & Media",
+      "categorySlug": "video-audio-media",
+      "categoryIcon": "🎬",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Automatically dismisses the \"Video paused. Continue watching?\" prompt on YouTube and YouTube Music.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "web-tools-no-install-10015-tools",
+      "name": "10015 Tools",
+      "url": "https://10015.io/",
+      "domain": "10015.io",
+      "category": "Zero-Install Web Apps",
+      "categorySlug": "web-tools-no-install",
+      "categoryIcon": "🌐",
+      "platforms": [
+        "Web"
+      ],
+      "description": "All-in-one collection of free text, image, CSS, coding, color, and social media utilities.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "web-tools-no-install-bundlephobia",
+      "name": "Bundlephobia",
+      "url": "https://bundlephobia.com/",
+      "domain": "bundlephobia.com",
+      "category": "Zero-Install Web Apps",
+      "categorySlug": "web-tools-no-install",
+      "categoryIcon": "🌐",
+      "platforms": [
+        "Web"
+      ],
+      "description": "Finds the minified + gzipped bundle cost of adding any npm package to your frontend project.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "web-tools-no-install-can-i-use",
+      "name": "Can I Use",
+      "url": "https://caniuse.com/",
+      "domain": "caniuse.com",
+      "category": "Zero-Install Web Apps",
+      "categorySlug": "web-tools-no-install",
+      "categoryIcon": "🌐",
+      "platforms": [
+        "Web"
+      ],
+      "description": "Up-to-date browser support tables for modern HTML5, CSS, and JavaScript web APIs.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "web-tools-no-install-carbon",
+      "name": "Carbon",
+      "url": "https://carbon.now.sh/",
+      "domain": "carbon.now.sh",
+      "category": "Zero-Install Web Apps",
+      "categorySlug": "web-tools-no-install",
+      "categoryIcon": "🌐",
+      "platforms": [
+        "Web"
+      ],
+      "description": "Create and share beautiful syntax-highlighted images of your source code in seconds.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "web-tools-no-install-codepen",
+      "name": "CodePen",
+      "url": "https://codepen.io/",
+      "domain": "codepen.io",
+      "category": "Zero-Install Web Apps",
+      "categorySlug": "web-tools-no-install",
+      "categoryIcon": "🌐",
+      "platforms": [
+        "Web"
+      ],
+      "description": "Social frontend playground for testing and sharing HTML, CSS, and JavaScript snippets live.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "web-tools-no-install-codesandbox",
+      "name": "CodeSandbox",
+      "url": "https://codesandbox.io/",
+      "domain": "codesandbox.io",
+      "category": "Zero-Install Web Apps",
+      "categorySlug": "web-tools-no-install",
+      "categoryIcon": "🌐",
+      "platforms": [
+        "Web"
+      ],
+      "description": "Instant cloud and browser-based sandboxes for React, Vue, Next.js, and Node.js prototypes (free tier).",
+      "isOpenSource": false,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "web-tools-no-install-crontab-guru",
+      "name": "Crontab.guru",
+      "url": "https://crontab.guru/",
+      "domain": "crontab.guru",
+      "category": "Zero-Install Web Apps",
+      "categorySlug": "web-tools-no-install",
+      "categoryIcon": "🌐",
+      "platforms": [
+        "Web"
+      ],
+      "description": "Quick and simple editor for cron schedule expressions with human-readable explanations.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "web-tools-no-install-cyberchef",
+      "name": "CyberChef",
+      "url": "https://gchq.github.io/CyberChef/",
+      "domain": "gchq.github.io",
+      "category": "Zero-Install Web Apps",
+      "categorySlug": "web-tools-no-install",
+      "categoryIcon": "🌐",
+      "platforms": [
+        "Web"
+      ],
+      "description": "GCHQ's open-source \"Cyber Swiss Army Knife\" for encryption, encoding, compression, and data analysis—100% client-side.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "web-tools-no-install-diffchecker",
+      "name": "Diffchecker",
+      "url": "https://www.diffchecker.com/",
+      "domain": "diffchecker.com",
+      "category": "Zero-Install Web Apps",
+      "categorySlug": "web-tools-no-install",
+      "categoryIcon": "🌐",
+      "platforms": [
+        "Web"
+      ],
+      "description": "Compare text, code, JSON, and files side-by-side in the browser to spot differences instantly.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "web-tools-no-install-draw-io-diagrams-net",
+      "name": "Draw.io (diagrams.net)",
+      "url": "https://app.diagrams.net/",
+      "domain": "app.diagrams.net",
+      "category": "Zero-Install Web Apps",
+      "categorySlug": "web-tools-no-install",
+      "categoryIcon": "🌐",
+      "platforms": [
+        "Web"
+      ],
+      "description": "Free, open-source diagramming tool for flowcharts, architecture diagrams, ERDs, and UML.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "web-tools-no-install-excalidraw",
+      "name": "Excalidraw",
+      "url": "https://excalidraw.com/",
+      "domain": "excalidraw.com",
+      "category": "Zero-Install Web Apps",
+      "categorySlug": "web-tools-no-install",
+      "categoryIcon": "🌐",
+      "platforms": [
+        "Web"
+      ],
+      "description": "Open-source virtual whiteboard with a hand-drawn aesthetic, real-time collaboration, and local export.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "web-tools-no-install-hoppscotch",
+      "name": "Hoppscotch",
+      "url": "https://hoppscotch.io/",
+      "domain": "hoppscotch.io",
+      "category": "Zero-Install Web Apps",
+      "categorySlug": "web-tools-no-install",
+      "categoryIcon": "🌐",
+      "platforms": [
+        "Web"
+      ],
+      "description": "Open-source, lightweight API development ecosystem for REST, GraphQL, and WebSocket testing.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "web-tools-no-install-it-tools",
+      "name": "IT-Tools",
+      "url": "https://it-tools.tech/",
+      "domain": "it-tools.tech",
+      "category": "Zero-Install Web Apps",
+      "categorySlug": "web-tools-no-install",
+      "categoryIcon": "🌐",
+      "platforms": [
+        "Web"
+      ],
+      "description": "Open-source collection of 70+ handy client-side utilities for developers: JWT, UUID, hash, YAML/JSON, and more.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "web-tools-no-install-jsfiddle",
+      "name": "JSFiddle",
+      "url": "https://jsfiddle.net/",
+      "domain": "jsfiddle.net",
+      "category": "Zero-Install Web Apps",
+      "categorySlug": "web-tools-no-install",
+      "categoryIcon": "🌐",
+      "platforms": [
+        "Web"
+      ],
+      "description": "Classic online IDE for rapid testing and sharing of HTML, CSS, and JavaScript code.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "web-tools-no-install-json-crack",
+      "name": "JSON Crack",
+      "url": "https://jsoncrack.com/",
+      "domain": "jsoncrack.com",
+      "category": "Zero-Install Web Apps",
+      "categorySlug": "web-tools-no-install",
+      "categoryIcon": "🌐",
+      "platforms": [
+        "Web"
+      ],
+      "description": "Visualizes JSON, YAML, XML, and CSV data as interactive node-based graphs right in the browser.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "web-tools-no-install-mermaid-live-editor",
+      "name": "Mermaid Live Editor",
+      "url": "https://mermaid.live/",
+      "domain": "mermaid.live",
+      "category": "Zero-Install Web Apps",
+      "categorySlug": "web-tools-no-install",
+      "categoryIcon": "🌐",
+      "platforms": [
+        "Web"
+      ],
+      "description": "Live browser editor for rendering flowcharts, sequence diagrams, and Gantt charts from Markdown-like text.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "web-tools-no-install-omnitools",
+      "name": "OmniTools",
+      "url": "https://omnitools.app/",
+      "domain": "omnitools.app",
+      "category": "Zero-Install Web Apps",
+      "categorySlug": "web-tools-no-install",
+      "categoryIcon": "🌐",
+      "platforms": [
+        "Web"
+      ],
+      "description": "Self-hostable, client-side web suite of image, video, PDF, text, and developer tools with zero server uploads.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "web-tools-no-install-pairdrop",
+      "name": "PairDrop",
+      "url": "https://pairdrop.net/",
+      "domain": "pairdrop.net",
+      "category": "Zero-Install Web Apps",
+      "categorySlug": "web-tools-no-install",
+      "categoryIcon": "🌐",
+      "platforms": [
+        "Web"
+      ],
+      "description": "Open-source, peer-to-peer local file sharing across devices via WebRTC—like AirDrop in any browser.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "web-tools-no-install-photopea",
+      "name": "Photopea",
+      "url": "https://www.photopea.com/",
+      "domain": "photopea.com",
+      "category": "Zero-Install Web Apps",
+      "categorySlug": "web-tools-no-install",
+      "categoryIcon": "🌐",
+      "platforms": [
+        "Web"
+      ],
+      "description": "Advanced browser-based image editor supporting PSD, XCF, Sketch, XD, and RAW files for free.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "web-tools-no-install-ray-so",
+      "name": "Ray.so",
+      "url": "https://ray.so/",
+      "domain": "ray.so",
+      "category": "Zero-Install Web Apps",
+      "categorySlug": "web-tools-no-install",
+      "categoryIcon": "🌐",
+      "platforms": [
+        "Web"
+      ],
+      "description": "Raycast's clean, minimal tool for generating polished code screenshots and developer icons.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "web-tools-no-install-regex101",
+      "name": "Regex101",
+      "url": "https://regex101.com/",
+      "domain": "regex101.com",
+      "category": "Zero-Install Web Apps",
+      "categorySlug": "web-tools-no-install",
+      "categoryIcon": "🌐",
+      "platforms": [
+        "Web"
+      ],
+      "description": "Interactive regular expression tester, debugger, and explainer supporting PCRE, JS, Python, and Go.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "web-tools-no-install-squoosh",
+      "name": "Squoosh",
+      "url": "https://squoosh.app/",
+      "domain": "squoosh.app",
+      "category": "Zero-Install Web Apps",
+      "categorySlug": "web-tools-no-install",
+      "categoryIcon": "🌐",
+      "platforms": [
+        "Web"
+      ],
+      "description": "Google Chrome Labs' open-source image compressor comparing WebP, AVIF, and MozJPEG side-by-side locally.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "web-tools-no-install-stackblitz",
+      "name": "StackBlitz",
+      "url": "https://stackblitz.com/",
+      "domain": "stackblitz.com",
+      "category": "Zero-Install Web Apps",
+      "categorySlug": "web-tools-no-install",
+      "categoryIcon": "🌐",
+      "platforms": [
+        "Web"
+      ],
+      "description": "Runs full-stack Node.js, Vite, React, and Next.js environments natively inside the browser via WebContainers.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "web-tools-no-install-svgomg",
+      "name": "SVGOMG",
+      "url": "https://jakearchibald.github.io/svgomg/",
+      "domain": "jakearchibald.github.io",
+      "category": "Zero-Install Web Apps",
+      "categorySlug": "web-tools-no-install",
+      "categoryIcon": "🌐",
+      "platforms": [
+        "Web"
+      ],
+      "description": "Web GUI for SVGO that strips bloat and optimizes SVG vector graphics locally in real time.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "web-tools-no-install-tinywow",
+      "name": "TinyWow",
+      "url": "https://tinywow.com/",
+      "domain": "tinywow.com",
+      "category": "Zero-Install Web Apps",
+      "categorySlug": "web-tools-no-install",
+      "categoryIcon": "🌐",
+      "platforms": [
+        "Web"
+      ],
+      "description": "Free suite of browser-based PDF, image, video, and file conversion utilities with automatic file deletion.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "web-tools-no-install-transform-tools",
+      "name": "Transform.tools",
+      "url": "https://transform.tools/",
+      "domain": "transform.tools",
+      "category": "Zero-Install Web Apps",
+      "categorySlug": "web-tools-no-install",
+      "categoryIcon": "🌐",
+      "platforms": [
+        "Web"
+      ],
+      "description": "Polyglot converter for turning JSON into TypeScript, Go structs, GraphQL, Zod, and CSS into JS.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "web-tools-no-install-wormhole",
+      "name": "Wormhole",
+      "url": "https://wormhole.app/",
+      "domain": "wormhole.app",
+      "category": "Zero-Install Web Apps",
+      "categorySlug": "web-tools-no-install",
+      "categoryIcon": "🌐",
+      "platforms": [
+        "Web"
+      ],
+      "description": "Simple, end-to-end encrypted file sharing up to 10 GB directly from your browser with expiring links.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "writing-reading-research-beeline-reader",
+      "name": "BeeLine Reader",
+      "url": "https://www.beelinereader.com/",
+      "domain": "beelinereader.com",
+      "category": "Writing & Research",
+      "categorySlug": "writing-reading-research",
+      "categoryIcon": "📖",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Applies subtle color gradients to text lines to help your eyes track faster and reduce reading fatigue (free tier).",
+      "isOpenSource": false,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "writing-reading-research-cite-this-for-me",
+      "name": "Cite This For Me",
+      "url": "https://www.citethisforme.com/",
+      "domain": "citethisforme.com",
+      "category": "Writing & Research",
+      "categorySlug": "writing-reading-research",
+      "categoryIcon": "📖",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Generates formatted APA, MLA, Chicago, and Harvard citations from any webpage in one click.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "writing-reading-research-google-dictionary",
+      "name": "Google Dictionary",
+      "url": "https://chromewebstore.google.com/detail/google-dictionary-by-goog/mgijmajocgfcbeboacabfgobmjgjcoja",
+      "domain": "chromewebstore.google.com",
+      "category": "Writing & Research",
+      "categorySlug": "writing-reading-research",
+      "categoryIcon": "📖",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Double-click any word on any webpage to view its definition and pronunciation inline.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "writing-reading-research-hypothesis",
+      "name": "Hypothesis",
+      "url": "https://web.hypothes.is/",
+      "domain": "web.hypothes.is",
+      "category": "Writing & Research",
+      "categorySlug": "writing-reading-research",
+      "categoryIcon": "📖",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Open-source web annotation layer for highlighting, taking private notes, and discussing articles or PDFs.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "writing-reading-research-mendeley-web-importer",
+      "name": "Mendeley Web Importer",
+      "url": "https://www.mendeley.com/reference-management/web-importer",
+      "domain": "mendeley.com",
+      "category": "Writing & Research",
+      "categorySlug": "writing-reading-research",
+      "categoryIcon": "📖",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Safari"
+      ],
+      "description": "Imports academic papers, PDFs, and bibliographic metadata straight into your Mendeley library.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "writing-reading-research-mybib",
+      "name": "MyBib",
+      "url": "https://www.mybib.com/",
+      "domain": "mybib.com",
+      "category": "Writing & Research",
+      "categorySlug": "writing-reading-research",
+      "categoryIcon": "📖",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Ad-free citation generator supporting 9,000+ academic styles with automatic webpage metadata extraction.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "writing-reading-research-open-access-button",
+      "name": "Open Access Button",
+      "url": "https://openaccessbutton.org/",
+      "domain": "openaccessbutton.org",
+      "category": "Writing & Research",
+      "categorySlug": "writing-reading-research",
+      "categoryIcon": "📖",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Finds free, legal open-access versions of paywalled scholarly articles as you browse.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "writing-reading-research-reader-view",
+      "name": "Reader View",
+      "url": "https://webextension.org/listing/chrome-reader-view.html",
+      "domain": "webextension.org",
+      "category": "Writing & Research",
+      "categorySlug": "writing-reading-research",
+      "categoryIcon": "📖",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Open-source distraction-free reading mode with custom typography, dark themes, and text-to-speech.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "writing-reading-research-unpaywall",
+      "name": "Unpaywall",
+      "url": "https://unpaywall.org/",
+      "domain": "unpaywall.org",
+      "category": "Writing & Research",
+      "categorySlug": "writing-reading-research",
+      "categoryIcon": "📖",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Open-source extension that surfaces a green unlock icon whenever a legal, free PDF of a research paper exists.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "writing-reading-research-wikiwand",
+      "name": "Wikiwand",
+      "url": "https://www.wikiwand.com/",
+      "domain": "wikiwand.com",
+      "category": "Writing & Research",
+      "categorySlug": "writing-reading-research",
+      "categoryIcon": "📖",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Safari"
+      ],
+      "description": "Modernizes Wikipedia's layout with a clean sidebar table of contents, faster previews, and dark mode.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "writing-reading-research-yomitan",
+      "name": "Yomitan",
+      "url": "https://yomitan.wiki/",
+      "domain": "yomitan.wiki",
+      "category": "Writing & Research",
+      "categorySlug": "writing-reading-research",
+      "categoryIcon": "📖",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Open-source pop-up dictionary and one-click Anki flashcard creator for Japanese and language learners.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "writing-reading-research-zotero-connector",
+      "name": "Zotero Connector",
+      "url": "https://www.zotero.org/download/connectors",
+      "domain": "zotero.org",
+      "category": "Writing & Research",
+      "categorySlug": "writing-reading-research",
+      "categoryIcon": "📖",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Safari"
+      ],
+      "description": "Open-source research assistant that automatically detects and saves papers, books, and citations to Zotero.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "writing-reading-research-markdownload",
+      "name": "MarkDownload",
+      "url": "https://github.com/deathau/markdownload",
+      "domain": "github.com",
+      "category": "Writing & Research",
+      "categorySlug": "writing-reading-research",
+      "categoryIcon": "📖",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge",
+        "Safari"
+      ],
+      "description": "Open-source Markdown web clipper that converts articles and docs into clean `.md` files locally.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "writing-reading-research-project-naptha",
+      "name": "Project Naptha",
+      "url": "https://projectnaptha.com/",
+      "domain": "projectnaptha.com",
+      "category": "Writing & Research",
+      "categorySlug": "writing-reading-research",
+      "categoryIcon": "📖",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Highlights, copies, and translates text embedded directly inside images on any webpage.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-todoist-for-chrome",
+      "name": "Todoist for Chrome",
+      "url": "https://todoist.com",
+      "domain": "todoist.com",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Add tasks from any webpage straight to your Todoist inbox.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-i-don-t-care-about-cookies",
+      "name": "I Don't Care About Cookies",
+      "url": "https://www.i-dont-care-about-cookies.eu",
+      "domain": "i-dont-care-about-cookies.eu",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Auto-dismisses cookie consent banners.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-merlin",
+      "name": "Merlin",
+      "url": "https://www.getmerlin.in",
+      "domain": "getmerlin.in",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Multi-model AI assistant usable on any webpage; free tier included.",
+      "isOpenSource": false,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "addition-list-1-monica",
+      "name": "Monica",
+      "url": "https://monica.im",
+      "domain": "monica.im",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome",
+        "Edge"
+      ],
+      "description": "All-in-one AI sidebar for chat, writing, and translation; free tier included.",
+      "isOpenSource": false,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "addition-list-1-youtube-summary-with-chatgpt-claude",
+      "name": "YouTube Summary with ChatGPT & Claude",
+      "url": "https://chromewebstore.google.com/search/YouTube%20Summary%20with%20ChatGPT%20and%20Claude",
+      "domain": "chromewebstore.google.com",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "One-click AI summary and transcript for YouTube videos.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-fireflies-ai",
+      "name": "Fireflies.ai",
+      "url": "https://fireflies.ai",
+      "domain": "fireflies.ai",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "AI note-taker that joins and transcribes browser-based video calls; free tier included.",
+      "isOpenSource": false,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "addition-list-1-aiprm-for-chatgpt",
+      "name": "AIPRM for ChatGPT",
+      "url": "https://www.aiprm.com",
+      "domain": "aiprm.com",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Library of community prompt templates injected into ChatGPT's UI.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-superpower-chatgpt",
+      "name": "Superpower ChatGPT",
+      "url": "https://chromewebstore.google.com/search/Superpower%20ChatGPT",
+      "domain": "chromewebstore.google.com",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Adds folders, prompt presets, and export options to ChatGPT.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-eightify",
+      "name": "Eightify",
+      "url": "https://eightify.app",
+      "domain": "eightify.app",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "AI YouTube video summarizer with key-point extraction.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-wcag-color-contrast-checker",
+      "name": "WCAG Color Contrast Checker",
+      "url": "https://chromewebstore.google.com/search/WCAG%20Color%20Contrast%20Checker",
+      "domain": "chromewebstore.google.com",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Checks text/background contrast against WCAG AA/AAA thresholds.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-fontanello",
+      "name": "Fontanello",
+      "url": "https://chromewebstore.google.com/search/Fontanello",
+      "domain": "chromewebstore.google.com",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Right-click any text to instantly reveal the font in use.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-site-palette",
+      "name": "Site Palette",
+      "url": "https://chromewebstore.google.com/search/Site%20Palette",
+      "domain": "chromewebstore.google.com",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Extracts the dominant color palette from any website.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-web-developer-checklist",
+      "name": "Web Developer Checklist",
+      "url": "https://chromewebstore.google.com/search/Web%20Developer%20Checklist",
+      "domain": "chromewebstore.google.com",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Runs a page through common design, SEO, and accessibility best practices.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-muzli",
+      "name": "Muzli",
+      "url": "https://muz.li",
+      "domain": "muz.li",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Design-inspiration new-tab feed pulling from top design sites.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-page-ruler",
+      "name": "Page Ruler",
+      "url": "https://chromewebstore.google.com/search/Page%20Ruler",
+      "domain": "chromewebstore.google.com",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Draws an on-page ruler to measure elements in pixels.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-image-color-picker",
+      "name": "Image Color Picker",
+      "url": "https://chromewebstore.google.com/search/Image%20Color%20Picker",
+      "domain": "chromewebstore.google.com",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Pick colors directly from any image open in the browser.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-keyword-surfer",
+      "name": "Keyword Surfer",
+      "url": "https://surferseo.com/keyword-surfer-extension",
+      "domain": "surferseo.com",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Free monthly search volume shown directly in Google results.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-google-tag-assistant-companion",
+      "name": "Google Tag Assistant Companion",
+      "url": "https://tagassistant.google.com",
+      "domain": "tagassistant.google.com",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Debug Google tags (GA4, Ads, GTM) firing on a page.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-nofollow-noopener-noreferrer-checker",
+      "name": "Nofollow, NoOpener, NoReferrer Checker",
+      "url": "https://chromewebstore.google.com/search/Nofollow%20NoOpener%20NoReferrer",
+      "domain": "chromewebstore.google.com",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Highlights nofollow, noopener, and noreferrer link attributes at a glance.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-camelcamelcamel",
+      "name": "Camelcamelcamel",
+      "url": "https://camelcamelcamel.com",
+      "domain": "camelcamelcamel.com",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Tracks Amazon price history and alerts you on price drops.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-fakespot",
+      "name": "Fakespot",
+      "url": "https://www.fakespot.com",
+      "domain": "fakespot.com",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Grades product listings and reviews for authenticity.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-retailmenot-deal-finder",
+      "name": "RetailMeNot Deal Finder",
+      "url": "https://www.retailmenot.com",
+      "domain": "retailmenot.com",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Surfaces available coupon codes automatically at checkout.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-aliprice-shopping-assistant",
+      "name": "AliPrice Shopping Assistant",
+      "url": "https://www.aliprice.com",
+      "domain": "aliprice.com",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Price history and similar-product search for AliExpress/Amazon.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-couponbirds",
+      "name": "CouponBirds",
+      "url": "https://www.couponbirds.com",
+      "domain": "couponbirds.com",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Coupon and cash-back finder covering 100k+ stores; freemium.",
+      "isOpenSource": false,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "addition-list-1-piggy-cashback-coupons",
+      "name": "Piggy — Cashback & Coupons",
+      "url": "https://www.getpiggy.com",
+      "domain": "getpiggy.com",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Cash-back and coupon alerts while shopping online.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-nocoffee-vision-simulator",
+      "name": "NoCoffee Vision Simulator",
+      "url": "https://chromewebstore.google.com/search/NoCoffee%20Vision%20Simulator",
+      "domain": "chromewebstore.google.com",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Simulates low-vision conditions to test site accessibility.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-speechify",
+      "name": "Speechify",
+      "url": "https://speechify.com",
+      "domain": "speechify.com",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Text-to-speech reader with natural-sounding voices; free tier included.",
+      "isOpenSource": false,
+      "hasFreeTierNote": true
+    },
+    {
+      "id": "addition-list-1-text-to-speech",
+      "name": "Text to Speech",
+      "url": "https://chromewebstore.google.com/search/Text%20to%20Speech",
+      "domain": "chromewebstore.google.com",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Reads webpage text aloud with adjustable speed and voice.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-visor-text-spacing-reading-focus",
+      "name": "Visor — Text Spacing & Reading Focus",
+      "url": "https://chromewebstore.google.com/search/Visor%20Text%20Spacing",
+      "domain": "chromewebstore.google.com",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Reading ruler and text-spacing tool for dyslexia and low vision.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-reddit-enhancement-suite",
+      "name": "Reddit Enhancement Suite",
+      "url": "https://redditenhancementsuite.com",
+      "domain": "redditenhancementsuite.com",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "The classic RES toolkit: tagging, filtering, inline media, and more.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-social-fixer",
+      "name": "Social Fixer",
+      "url": "https://socialfixer.com",
+      "domain": "socialfixer.com",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome",
+        "Firefox"
+      ],
+      "description": "Deep customization of the Facebook news feed and layout.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-tweak-new-twitter",
+      "name": "Tweak New Twitter",
+      "url": "https://github.com/insin/tweak-new-twitter",
+      "domain": "github.com",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Strips algorithmic clutter from the X/Twitter timeline.",
+      "isOpenSource": true,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-unhook-remove-youtube-recommended-videos",
+      "name": "Unhook — Remove YouTube Recommended Videos",
+      "url": "https://unhook.app",
+      "domain": "unhook.app",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Strips YouTube's homepage feed, recommendations, and comments to reduce distraction.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-instapaper",
+      "name": "Instapaper",
+      "url": "https://www.instapaper.com",
+      "domain": "instapaper.com",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Safari"
+      ],
+      "description": "Clean, distraction-free \"read later\" list with offline sync.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-to-google-translate",
+      "name": "To Google Translate",
+      "url": "https://chromewebstore.google.com/search/To%20Google%20Translate",
+      "domain": "chromewebstore.google.com",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "Translate selected text or whole pages without leaving the tab.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-qr-code-extension",
+      "name": "QR Code Extension",
+      "url": "https://chromewebstore.google.com/search/QR%20Code%20Extension",
+      "domain": "chromewebstore.google.com",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Instantly generates a scannable QR code for the current page URL.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-print-edit-we",
+      "name": "Print Edit WE",
+      "url": "https://chromewebstore.google.com/search/Print%20Edit%20WE",
+      "domain": "chromewebstore.google.com",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Firefox"
+      ],
+      "description": "Edit a webpage's content before printing (remove sections/images).",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-auto-refresh-plus",
+      "name": "Auto Refresh Plus",
+      "url": "https://chromewebstore.google.com/search/Auto%20Refresh%20Plus",
+      "domain": "chromewebstore.google.com",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Automatically reloads a tab on a custom timer.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-ip-address-and-domain-information",
+      "name": "IP Address and Domain Information",
+      "url": "https://chromewebstore.google.com/search/IP%20Address%20and%20Domain%20Information",
+      "domain": "chromewebstore.google.com",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Shows IP, hosting, and WHOIS details for the current site.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-tabli",
+      "name": "Tabli",
+      "url": "https://chromewebstore.google.com/search/Tabli",
+      "domain": "chromewebstore.google.com",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome"
+      ],
+      "description": "Manage windows and tabs from a clean popup list.",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    },
+    {
+      "id": "addition-list-1-web-archives",
+      "name": "Web Archives",
+      "url": "https://chromewebstore.google.com/search/Web%20Archives",
+      "domain": "chromewebstore.google.com",
+      "category": "Community Batch",
+      "categorySlug": "addition-list-1",
+      "categoryIcon": "🆕",
+      "platforms": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+      ],
+      "description": "View archived/cached versions of a page across multiple archive services. | Category | New entries | |---|---| | Productivity | 16 | | Privacy & Security | 16 | | Developer Tools | 16 | | AI Tools | 16 | | Design & Color | 16 | | SEO & Marketing | 16 | | Shopping & Deals | 13 | | Accessibility | 15 | | Social Media | 12 | | Misc | 16 | | **Total** | **152** | Once merged, update the badge in the main README from `134+` to `280+` (or whatever your post-dedupe count lands on).",
+      "isOpenSource": false,
+      "hasFreeTierNote": false
+    }
+  ]
+}

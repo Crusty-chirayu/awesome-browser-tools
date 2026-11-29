@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Awesome Browser Tools — Free Extensions &amp; Web Apps Launcher</title>
+  <meta name="description" content="Search and launch 368+ curated free browser extensions, zero-install web apps, and developer utilities. Maintained by Chirayu Babu Jaysawal." />
+  <meta property="og:title" content="Awesome Browser Tools — Interactive Launcher" />
+  <meta property="og:description" content="Fast, zero-paywall directory of free browser extensions and zero-install web tools." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Command Header -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="./" class="brand" aria-label="Awesome Browser Tools Home">
+        <span class="brand-mark" aria-hidden="true">⌘</span>
+        <span class="brand-text">
+          <strong>Awesome Browser Tools</strong>
+          <small>by <span class="brand-author">Chirayu</span></small>
+        </span>
+      </a>
+
+      <div class="search-wrap" role="search">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="8" />
+          <path d="m21 21-4.3-4.3" />
+        </svg>
+        <input
+          id="searchInput"
+          type="search"
+          placeholder="Search 368+ free tools, categories, or domains..."
+          autocomplete="off"
+          aria-label="Search tools"
+        />
+        <kbd class="kbd-hint" aria-hidden="true">/</kbd>
+      </div>
+
+      <div class="topbar-actions">
+        <button id="stackToggleBtn" class="btn btn-ghost" type="button" aria-pressed="false" title="View saved tools">
+          <span>★ My Stack</span>
+          <span id="stackCount" class="pill-count">0</span>
+        </button>
+        <button id="themeToggleBtn" class="btn btn-icon" type="button" aria-label="Toggle color theme" title="Toggle Dark/Light theme">
+          <span id="themeIcon" aria-hidden="true">☀</span>
+        </button>
+        <a class="btn btn-primary" href="https://github.com/Crusty-chirayu/awesome-browser-tools" target="_blank" rel="noopener noreferrer">
+          GitHub ★
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <!-- Hero / Starter Packs Strip -->
+    <section class="intro-strip" aria-label="Quick Packs">
+      <div class="intro-copy">
+        <h1>Launch the best <span class="accent">free browser tools</span> in one click.</h1>
+        <p id="statsSummary">Loading curated directory...</p>
+      </div>
+      <div class="pack-bar" role="group" aria-label="Starter Packs">
+        <button class="pack-chip active" data-pack="all" type="button">All Tools</button>
+        <button class="pack-chip" data-pack="privacy" type="button">🛡️ Privacy Pack</button>
+        <button class="pack-chip" data-pack="developer" type="button">🛠️ Dev Pack</button>
+        <button class="pack-chip" data-pack="noinstall" type="button">🌐 Zero-Install Web</button>
+        <button class="pack-chip" data-pack="research" type="button">🎓 Researcher Pack</button>
+        <button class="pack-chip" data-pack="osint" type="button">🕵️ OSINT Pack</button>
+      </div>
+    </section>
+
+    <div class="workspace">
+      <!-- Category Sidebar -->
+      <aside class="sidebar" aria-label="Categories">
+        <div class="sidebar-header">
+          <span>Categories</span>
+        </div>
+        <nav id="categoryList" class="category-list"></nav>
+      </aside>
+
+      <!-- Main Grid Area -->
+      <section class="content-area" aria-label="Tool Directory">
+        <!-- Filter Toolbar -->
+        <div class="toolbar">
+          <div class="platform-filters" role="group" aria-label="Filter by platform">
+            <button class="filter-chip active" data-platform="all" type="button">All Platforms</button>
+            <button class="filter-chip" data-platform="Chrome" type="button">Chrome</button>
+            <button class="filter-chip" data-platform="Firefox" type="button">Firefox</button>
+            <button class="filter-chip" data-platform="Edge" type="button">Edge</button>
+            <button class="filter-chip" data-platform="Safari" type="button">Safari</button>
+            <button class="filter-chip" data-platform="Web" type="button">Web (No Install)</button>
+          </div>
+
+          <div class="toolbar-right">
+            <label class="toggle-label">
+              <input type="checkbox" id="ossOnlyToggle" />
+              <span>Open Source only</span>
+            </label>
+            <button id="exportStackBtn" class="btn btn-ghost btn-sm hidden" type="button">
+              Export Stack (.md)
+            </button>
+          </div>
+        </div>
+
+        <div class="results-meta">
+          <span id="resultsCount">Loading tools...</span>
+          <button id="resetFiltersBtn" class="link-btn hidden" type="button">Reset all filters</button>
+        </div>
+
+        <!-- Cards Grid (starts with loading skeletons) -->
+        <div id="toolsGrid" class="tools-grid" aria-live="polite">
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+        </div>
+
+        <!-- Empty State -->
+        <div id="emptyState" class="empty-state hidden">
+          <div class="empty-icon" aria-hidden="true">⌕</div>
+          <h3>No matching tools found</h3>
+          <p>Try clearing your search query or switching platforms/categories.</p>
+          <button id="emptyResetBtn" class="btn btn-primary" type="button">Show all tools</button>
+        </div>
+
+        <!-- Error State -->
+        <div id="errorState" class="empty-state hidden">
+          <div class="empty-icon" aria-hidden="true">!</div>
+          <h3>Could not load tool directory</h3>
+          <p>Please check your connection or retry loading the catalog.</p>
+          <button id="retryBtn" class="btn btn-primary" type="button">Retry</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>
+        Built &amp; maintained by
+        <a href="https://chirayu.dpdns.org" target="_blank" rel="noopener noreferrer"><strong>Chirayu Babu Jaysawal</strong></a>
+        · Open Source under MIT License
+      </p>
+      <div class="footer-links">
+        <a href="https://chirayu.dpdns.org" target="_blank" rel="noopener noreferrer">Portfolio</a>
+        <a href="https://github.com/Crusty-chirayu" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/Crusty-chirayu/awesome-browser-tools/issues/new?template=suggest-tool.yml" target="_blank" rel="noopener noreferrer">Suggest a Tool</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
