@@ -47,6 +47,19 @@
 
 > **Why this repository exists:** Most "best extensions" lists are cluttered with SEO spam, affiliate links, and hidden paywalls. **Awesome Browser Tools** is a strictly curated, open-source directory of **490+ genuinely free** browser extensions, zero-install web apps, and power-user utilities—maintained for the global developer and open-source community by **[Chirayu Babu Jaysawal](https://chirayu.dpdns.org)**.
 
+---
+
+## 🚀 Interactive Web Launcher (GitHub Pages)
+
+Prefer browsing with icons, instant search (`/` or `Ctrl+K`), platform filters, and one-click launching instead of scrolling Markdown files?
+
+👉 **[Open the Live Web Launcher → https://crusty-chirayu.github.io/awesome-browser-tools/](https://crusty-chirayu.github.io/awesome-browser-tools/)**
+
+- **368+ Deduplicated Tools** with favicons, direct launch buttons, and one-click URL copy.
+- **Filter by Category, Platform (`Chrome`, `Firefox`, `Edge`, `Safari`, `Web`), or Open Source.**
+- **Starter Packs & My Stack:** Save your favorite tools locally and export your custom stack as Markdown.
+- **Auto-Synced:** Automatically rebuilt from `categories/*.md` and deployed via [GitHub Actions](.github/workflows/pages.yml) on every push to `main`.
+
 <p align="center">
   <img src="assets/divider.svg" alt="" width="100%" />
 </p>
@@ -158,6 +171,7 @@ Curated, engineered, and maintained by **[Chirayu Babu Jaysawal](https://chirayu
 
 | Channel | Link |
 | :--- | :--- |
+| 🚀 **Live Web Launcher** | [https://crusty-chirayu.github.io/awesome-browser-tools/](https://crusty-chirayu.github.io/awesome-browser-tools/) |
 | 🌐 **Portfolio** | [https://chirayu.dpdns.org](https://chirayu.dpdns.org) |
 | 🐙 **GitHub** | [https://github.com/Crusty-chirayu](https://github.com/Crusty-chirayu) |
 | 📦 **Repository** | [Crusty-chirayu/awesome-browser-tools](https://github.com/Crusty-chirayu/awesome-browser-tools) |
