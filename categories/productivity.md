@@ -169,3 +169,11 @@ The Hacker's Browser — navigate, scroll, and click any link using only your ke
 ### [Wallabag](https://wallabag.org/)
 **Category:** Productivity · **Platforms:** Chrome, Firefox  
 Open-source, self-hostable read-it-later app that extracts clean article text for offline reading.
+
+### [Copyfish](https://ocr.space/copyfish)
+**Category:** Productivity · **Platforms:** Chrome, Firefox, Edge  
+Free OCR extension that extracts and translates text from images, PDFs, and videos via drag-selection.
+
+### [Table Capture](https://www.georgemike.com/tables/docs/)
+**Category:** Productivity · **Platforms:** Chrome, Edge  
+Detects HTML tables on any webpage and copies them cleanly to Google Sheets or Excel (free tier).

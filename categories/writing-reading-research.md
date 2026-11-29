@@ -59,3 +59,11 @@ Open-source pop-up dictionary and one-click Anki flashcard creator for Japanese 
 ### [Zotero Connector](https://www.zotero.org/download/connectors)
 **Category:** Writing, Reading & Research · **Platforms:** Chrome, Firefox, Edge, Safari  
 Open-source research assistant that automatically detects and saves papers, books, and citations to Zotero.
+
+### [MarkDownload](https://github.com/deathau/markdownload)
+**Category:** Writing, Reading & Research · **Platforms:** Chrome, Firefox, Edge, Safari  
+Open-source Markdown web clipper that converts articles and docs into clean `.md` files locally.
+
+### [Project Naptha](https://projectnaptha.com/)
+**Category:** Writing, Reading & Research · **Platforms:** Chrome  
+Highlights, copies, and translates text embedded directly inside images on any webpage.

@@ -157,3 +157,19 @@ Measures Core Web Vitals (LCP, INP, CLS) in real time as you browse any page.
 ### [WhatRuns](https://www.whatruns.com/)
 **Category:** Developer Tools · **Platforms:** Chrome, Firefox  
 One-click detection of frameworks, WordPress plugins, fonts, and developer tools used on a site.
+
+### [Gitako](https://github.com/EnixCoda/Gitako)
+**Category:** Developer Tools · **Platforms:** Chrome, Firefox, Edge  
+Open-source file tree sidebar for GitHub with instant fuzzy file search and keyboard navigation.
+
+### [GitHub.dev](https://github.dev/)
+**Category:** Developer Tools · **Platforms:** Web  
+Press `.` on any GitHub repository to open a full browser-based VS Code editor instantly.
+
+### [Instant Data Scraper](https://webrobots.io/instant-data-scraper/)
+**Category:** Developer Tools · **Platforms:** Chrome  
+Zero-config heuristic web scraper that extracts lists and tables with pagination to CSV/XLSX.
+
+### [Web Scraper](https://webscraper.io/)
+**Category:** Developer Tools · **Platforms:** Chrome, Firefox  
+Point-and-click sitemap builder for unlimited local multi-page data extraction (free local extension).
