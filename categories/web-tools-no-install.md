@@ -68,6 +68,10 @@ Visualizes JSON, YAML, XML, and CSV data as interactive node-based graphs right 
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Live browser editor for rendering flowcharts, sequence diagrams, and Gantt charts from Markdown-like text.
 
+### [Offline GIF Editor](https://offlinegifeditor.com/)
+**Category:** Zero-Install Web Apps · **Platforms:** Web  
+100% client-side browser GIF workbench for cropping, compressing for Discord/Slack, removing backgrounds, editing frames, and converting GIF/MP4/WebP/APNG with zero uploads or watermarks.
+
 ### [OmniTools](https://omnitools.app/)
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Self-hostable, client-side web suite of image, video, PDF, text, and developer tools with zero server uploads.
