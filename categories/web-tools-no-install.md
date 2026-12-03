@@ -64,6 +64,10 @@ Classic online IDE for rapid testing and sharing of HTML, CSS, and JavaScript co
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Visualizes JSON, YAML, XML, and CSV data as interactive node-based graphs right in the browser.
 
+### [Marquorum Commission Calculator](https://marquorum.com/commissions-and-payouts#commission-calculator-title)
+**Category:** Zero-Install Web Apps · **Platforms:** Web  
+Estimate the commission per successful payment and the illustrated total for one Marquorum subscription using a selected plan and rate.
+
 ### [Mermaid Live Editor](https://mermaid.live/)
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Live browser editor for rendering flowcharts, sequence diagrams, and Gantt charts from Markdown-like text.
