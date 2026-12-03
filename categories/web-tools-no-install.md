@@ -36,6 +36,10 @@ Quick and simple editor for cron schedule expressions with human-readable explan
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 GCHQ's open-source "Cyber Swiss Army Knife" for encryption, encoding, compression, and data analysis—100% client-side.
 
+### [DeedArc Bridging Finance Calculator](https://deedarc.com/quote/)
+**Category:** Zero-Install Web Apps · **Platforms:** Web  
+Estimates borrowing costs, net cash, and potential refinance shortfalls for UK limited companies.
+
 ### [Diffchecker](https://www.diffchecker.com/)
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Compare text, code, JSON, and files side-by-side in the browser to spot differences instantly.
