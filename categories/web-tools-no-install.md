@@ -8,6 +8,10 @@ Free, zero-install web applications and client-side utilities that run directly 
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 All-in-one collection of free text, image, CSS, coding, color, and social media utilities.
 
+### [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/)
+**Category:** Zero-Install Web Apps · **Platforms:** Web  
+Free browser-based train bridge physics simulator with live compression/tension stress colours, slow-motion failure replays, 60 levels, sandbox, and level editor.
+
 ### [Bundlephobia](https://bundlephobia.com/)
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Finds the minified + gzipped bundle cost of adding any npm package to your frontend project.
