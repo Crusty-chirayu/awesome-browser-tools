@@ -8,6 +8,10 @@ Free, zero-install web applications and client-side utilities that run directly 
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 All-in-one collection of free text, image, CSS, coding, color, and social media utilities.
 
+### [Billsmith](https://billsmith.app/)
+**Category:** Zero-Install Web Apps · **Platforms:** Web  
+Free invoice, estimate and receipt maker that downloads PDF or Word files, plus 130+ calculators for building trades; no sign-up, no watermark.
+
 ### [Bundlephobia](https://bundlephobia.com/)
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Finds the minified + gzipped bundle cost of adding any npm package to your frontend project.
