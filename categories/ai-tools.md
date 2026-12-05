@@ -37,6 +37,9 @@ Automates web actions (monitor pages, extract data, summarize) using GPT-based a
 ### [Monica AI](https://monica.im/)
 **Category:** AI Tools · **Platforms:** Chrome  
 All-in-one AI copilot for chat, writing, and translation available in a sidebar, with a free tier.
+### [Renota](https://www.werenota.com)
+**Category:** AI Tools · **Platforms:** Chrome
+AI reading assistant in the browser sidebar: ask questions about selected text, get answers with numbered citations, and save them to a searchable knowledge base. Free tier included.
 
 ### [Sider](https://sidebar.ai/)
 **Category:** AI Tools · **Platforms:** Chrome, Firefox, Edge  
