@@ -75,3 +75,7 @@ Identifies any song playing in a browser tab—from YouTube, Twitch, or embedded
 ### [Speedtest by Ookla](https://www.speedtest.net/apps/chrome)
 **Category:** Misc · **Platforms:** Chrome  
 Measures your real-time ping, download, and upload speeds directly from the browser toolbar.
+
+### [Footalytics — Match Predictions](https://addons.mozilla.org/en-US/firefox/addon/footalytics-match-predictions)
+**Category:** Misc · **Platforms:** Firefox
+Football probability calculators that run in your browser — odds converter, Dixon–Coles match simulator, no-vig and combined probability — plus today's model probabilities and the public graded ledger.
