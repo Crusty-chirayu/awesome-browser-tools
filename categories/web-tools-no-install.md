@@ -40,6 +40,10 @@ GCHQ's open-source "Cyber Swiss Army Knife" for encryption, encoding, compressio
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Compare text, code, JSON, and files side-by-side in the browser to spot differences instantly.
 
+### [LaunchReel](https://suyuelab.com/launchreel/?ref=awesome_browser_tools)
+**Category:** Zero-Install Web Apps · **Platforms:** Web  
+Browser-native 3D screen recorder and product demo studio powered by WebCodecs; records and exports local 720p30 MP4s with Focus Zoom, 3D perspective, and zero server upload.
+
 ### [Draw.io (diagrams.net)](https://app.diagrams.net/)
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Free, open-source diagramming tool for flowcharts, architecture diagrams, ERDs, and UML.
