@@ -111,3 +111,7 @@ Polyglot converter for turning JSON into TypeScript, Go structs, GraphQL, Zod, a
 ### [Wormhole](https://wormhole.app/)
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Simple, end-to-end encrypted file sharing up to 10 GB directly from your browser with expiring links.
+
+### [YToolkit](https://ytoolkit.app/)
+**Category:** Zero-Install Web Apps · **Platforms:** Web  
+Free tools for YouTube creators, video, audio and images — channel analyzer, tag generator, converters and GIF makers, no signup, media processed locally.
