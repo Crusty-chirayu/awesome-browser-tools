@@ -8,6 +8,10 @@ Free, zero-install web applications and client-side utilities that run directly 
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 All-in-one collection of free text, image, CSS, coding, color, and social media utilities.
 
+### [AutoCat Password Generator](https://autocatsol.com/dev/password-generator.html)
+**Category:** Zero-Install Web Apps · **Platforms:** Web  
+Generates random passwords or diceware-style passphrases in the tab and shows the entropy in bits, so strength is a number rather than a badge.
+
 ### [Bundlephobia](https://bundlephobia.com/)
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Finds the minified + gzipped bundle cost of adding any npm package to your frontend project.
