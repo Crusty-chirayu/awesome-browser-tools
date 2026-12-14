@@ -69,3 +69,7 @@ Displays keyword search volume, CPC, and domain traffic estimates right inside G
 ### [View Rendered Source](https://chromewebstore.google.com/detail/view-rendered-source/ejgngohbdedoabanmclafpkoogegdpob)
 **Category:** SEO & Marketing · **Platforms:** Chrome  
 Compares raw HTML against JavaScript-rendered DOM so you can spot client-side SEO issues.
+
+### [SEOService.pk](https://www.seoservice.pk/seo-tools.html)
+**Category:** SEO & Marketing · **Platforms:** Web
+12 free SEO tools: SEO audit checker, keyword density checker, word counter, meta tag generator, sitemap generator and more. Free, no sign-up, no payment.
