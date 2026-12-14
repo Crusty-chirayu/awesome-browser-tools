@@ -48,6 +48,10 @@ Free, open-source diagramming tool for flowcharts, architecture diagrams, ERDs, 
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Open-source virtual whiteboard with a hand-drawn aesthetic, real-time collaboration, and local export.
 
+### [GPU Mining Electricity Break-Even Calculator](https://vexioagency.github.io/pc-hosting-costs/mining-electricity/)
+**Category:** Zero-Install Web Apps · **Platforms:** Web  
+Compare whole-PC energy readings with and without mining to calculate the extra electricity cost, remaining payout, and break-even tariff.
+
 ### [Hoppscotch](https://hoppscotch.io/)
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Open-source, lightweight API development ecosystem for REST, GraphQL, and WebSocket testing.
