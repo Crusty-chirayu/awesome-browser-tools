@@ -104,6 +104,10 @@ Web GUI for SVGO that strips bloat and optimizes SVG vector graphics locally in 
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Free suite of browser-based PDF, image, video, and file conversion utilities with automatic file deletion.
 
+### [Toolsy Hub](https://www.toolsy-hub.com/tools/pdf)
+**Category:** Zero-Install Web Apps · **Platforms:** Web  
+Free PDF tools (compress to a target size, merge, split, unlock) that run in the browser, so files you add stay on your device.
+
 ### [Transform.tools](https://transform.tools/)
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Polyglot converter for turning JSON into TypeScript, Go structs, GraphQL, Zod, and CSS into JS.
