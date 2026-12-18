@@ -88,6 +88,10 @@ Raycast's clean, minimal tool for generating polished code screenshots and devel
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Interactive regular expression tester, debugger, and explainer supporting PCRE, JS, Python, and Go.
 
+### [SnapShrink](https://snapshrink-tools.pages.dev/)
+**Category:** Zero-Install Web Apps · **Platforms:** Web  
+Free, private, browser-only image toolkit — compress, convert, resize, crop, pad and export 300 DPI passport, visa and print-sheet photos in the tab; files are processed locally and never uploaded.
+
 ### [Squoosh](https://squoosh.app/)
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Google Chrome Labs' open-source image compressor comparing WebP, AVIF, and MozJPEG side-by-side locally.
