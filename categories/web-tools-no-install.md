@@ -64,6 +64,10 @@ Classic online IDE for rapid testing and sharing of HTML, CSS, and JavaScript co
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Visualizes JSON, YAML, XML, and CSV data as interactive node-based graphs right in the browser.
 
+### [MasterKey Free Tools](https://masterkeydigital.github.io/masterkey-tools/)
+**Category:** Zero-Install Web Apps · **Platforms:** Web  
+Nine free client-side money calculators (debt payoff, freelance rate and tax reserve, seller margin, Airbnb profit, estate distribution, contractor bid, SaaS MRR and runway) that show the formula beside each result; no signup, nothing stored, optional paid templates linked from results.
+
 ### [Mermaid Live Editor](https://mermaid.live/)
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Live browser editor for rendering flowcharts, sequence diagrams, and Gantt charts from Markdown-like text.
