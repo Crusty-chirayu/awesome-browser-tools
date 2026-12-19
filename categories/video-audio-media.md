@@ -63,3 +63,7 @@ Boosts audio volume up to 600% per individual browser tab with a simple slider.
 ### [YouTube NonStop](https://github.com/lawfx/YoutubeNonStop)
 **Category:** Video, Audio & Media · **Platforms:** Chrome, Firefox  
 Automatically dismisses the "Video paused. Continue watching?" prompt on YouTube and YouTube Music.
+
+### [aiclip](https://clippingaifree.com/)
+**Category:** Video, Audio & Media · **Platforms:** Web (All modern browsers)  
+Free, zero-upload browser-local long-video clipper turning MP4, WebM, and MOV recordings into 9:16 Shorts, Reels, and TikTok clips with no sign-up or watermark, plus copy-ready FFmpeg batch commands.
