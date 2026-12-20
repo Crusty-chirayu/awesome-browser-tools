@@ -44,6 +44,10 @@ Compare text, code, JSON, and files side-by-side in the browser to spot differen
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Free, open-source diagramming tool for flowcharts, architecture diagrams, ERDs, and UML.
 
+### [DrawMini](https://drawmini.com)
+**Category:** Zero-Install Web Apps · **Platforms:** Web  
+Free Paint 11 style drawing app in the browser, no account, no tracking, local autosave and offline PWA support.
+
 ### [Excalidraw](https://excalidraw.com/)
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Open-source virtual whiteboard with a hand-drawn aesthetic, real-time collaboration, and local export.
