@@ -8,6 +8,10 @@ Free, zero-install web applications and client-side utilities that run directly 
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 All-in-one collection of free text, image, CSS, coding, color, and social media utilities.
 
+### [B2B Influencers](https://b2binfluencer.marketing/)
+**Category:** Zero-Install Web Apps · **Platforms:** Web  
+Search B2B creators, newsletters and podcasts by topic and check past brand mentions (free search, paid monitoring available).
+
 ### [Bundlephobia](https://bundlephobia.com/)
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Finds the minified + gzipped bundle cost of adding any npm package to your frontend project.
