@@ -48,6 +48,10 @@ Free, open-source diagramming tool for flowcharts, architecture diagrams, ERDs, 
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Open-source virtual whiteboard with a hand-drawn aesthetic, real-time collaboration, and local export.
 
+### [GladDoc](https://gladdoc.com/)
+**Category:** Zero-Install Web Apps · **Platforms:** Web
+Free, no-sign-up PDF and everyday tools that run in your browser, including merge, exact-size compress, convert, edit and sign, with files staying on your device and no daily limit or watermark.
+
 ### [Hoppscotch](https://hoppscotch.io/)
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Open-source, lightweight API development ecosystem for REST, GraphQL, and WebSocket testing.
