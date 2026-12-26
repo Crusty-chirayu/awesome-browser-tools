@@ -80,6 +80,10 @@ Open-source, peer-to-peer local file sharing across devices via WebRTC—like Ai
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Advanced browser-based image editor supporting PSD, XCF, Sketch, XD, and RAW files for free.
 
+### [PixelShrink](https://www.pixelshrink.app/)
+**Category:** Zero-Install Web Apps · **Platforms:** Web
+Compress, resize, crop and convert images locally in your browser — exact KB targets (20/50/100 KB), batches of 10, HEIC input, EXIF stripped, no uploads or account.
+
 ### [Ray.so](https://ray.so/)
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Raycast's clean, minimal tool for generating polished code screenshots and developer icons.
