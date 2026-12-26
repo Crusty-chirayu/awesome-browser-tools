@@ -28,6 +28,10 @@ Social frontend playground for testing and sharing HTML, CSS, and JavaScript sni
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Instant cloud and browser-based sandboxes for React, Vue, Next.js, and Node.js prototypes (free tier).
 
+### [ControllerTest](https://controllertest.com/tools/)
+**Category:** Zero-Install Web Apps · **Platforms:** Web
+Free browser controller diagnostics for buttons, sticks, triggers, vibration, stick drift, circularity, deadzones, mapping, and HID; no download or sign-up, readings stay on device. Disclosure: I run ControllerTest.com.
+
 ### [Crontab.guru](https://crontab.guru/)
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Quick and simple editor for cron schedule expressions with human-readable explanations.
