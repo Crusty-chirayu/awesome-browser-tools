@@ -68,6 +68,10 @@ Visualizes JSON, YAML, XML, and CSV data as interactive node-based graphs right 
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Live browser editor for rendering flowcharts, sequence diagrams, and Gantt charts from Markdown-like text.
 
+### [Minecraft Pixel Art](https://minecraft-pixel-art.com/editor/blueprint)
+**Category:** Zero-Install Web Apps · **Platforms:** Web<br>
+Convert an image into a Minecraft block blueprint with material counts and a PNG reference.
+
 ### [OmniTools](https://omnitools.app/)
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Self-hostable, client-side web suite of image, video, PDF, text, and developer tools with zero server uploads.
