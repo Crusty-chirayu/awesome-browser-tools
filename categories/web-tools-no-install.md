@@ -12,6 +12,14 @@ All-in-one collection of free text, image, CSS, coding, color, and social media 
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Finds the minified + gzipped bundle cost of adding any npm package to your frontend project.
 
+### [Bunny Cleaner HEIC to JPG](https://bunnycleaner.com/heic-to-jpg/)
+**Category:** Zero-Install Web Apps · **Platforms:** Web  
+Converts up to ten HEIC or HEIF images locally and saves the JPEGs separately or in a ZIP.
+
+### [Bunny Sign PDF](https://sign.bunnypdf.com/sign-pdf/)
+**Category:** Zero-Install Web Apps · **Platforms:** Web  
+Places a drawn signature or text on a PDF page and saves a copy in the browser.
+
 ### [Can I Use](https://caniuse.com/)
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Up-to-date browser support tables for modern HTML5, CSS, and JavaScript web APIs.
