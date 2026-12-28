@@ -80,6 +80,10 @@ Open-source, peer-to-peer local file sharing across devices via WebRTC—like Ai
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Advanced browser-based image editor supporting PSD, XCF, Sketch, XD, and RAW files for free.
 
+### [PhotoToLaser](https://www.phototolaser.com/)
+**Category:** Zero-Install Web Apps · **Platforms:** Web  
+Browser-local photo-to-laser prep tool generating 1-bit Jarvis dithered PNGs and true 16-bit 3D relief depth maps for LightBurn without uploading files (free tier available).
+
 ### [Ray.so](https://ray.so/)
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Raycast's clean, minimal tool for generating polished code screenshots and developer icons.
