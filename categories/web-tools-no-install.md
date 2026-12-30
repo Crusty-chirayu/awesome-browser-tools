@@ -64,6 +64,10 @@ Classic online IDE for rapid testing and sharing of HTML, CSS, and JavaScript co
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Visualizes JSON, YAML, XML, and CSV data as interactive node-based graphs right in the browser.
 
+### [LobbyClip photo layout](https://www.lobbyclip.com/#studio)
+**Category:** Zero-Install Web Apps · **Platforms:** Web  
+Combine two photos into a free local branded PNG board without signup; separate AI video generation is paid.
+
 ### [Mermaid Live Editor](https://mermaid.live/)
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Live browser editor for rendering flowcharts, sequence diagrams, and Gantt charts from Markdown-like text.
