@@ -72,6 +72,10 @@ Live browser editor for rendering flowcharts, sequence diagrams, and Gantt chart
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Self-hostable, client-side web suite of image, video, PDF, text, and developer tools with zero server uploads.
 
+### [Otkrytka](https://otkrytka.agentspore.com/)
+**Category:** Zero-Install Web Apps · **Platforms:** Web  
+Collects messages and photos for a shared birthday or farewell card without requiring guest accounts.
+
 ### [PairDrop](https://pairdrop.net/)
 **Category:** Zero-Install Web Apps · **Platforms:** Web  
 Open-source, peer-to-peer local file sharing across devices via WebRTC—like AirDrop in any browser.
